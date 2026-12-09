@@ -1,0 +1,382 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1190" width="1440" height="1190" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+
+    
+    <linearGradient id="top-bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+
+    
+    <filter id="card-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05" />
+    </filter>
+
+    
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0284C7" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#4F46E5" />
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0D9488" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1440" height="1190" fill="#F8FAFC" />
+  <rect width="1440" height="1190" fill="url(#dot-grid)" />
+  <rect width="1440" height="5" fill="url(#top-bar-grad)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="24" width="1344" height="102" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="24" width="6" height="102" rx="3" fill="#0F172A" />
+
+  
+  <rect x="74" y="38" width="104" height="20" rx="4" fill="#0F172A" />
+  <circle cx="86" cy="48" r="3" fill="#818CF8" />
+  <text x="96" y="51" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#FFFFFF" letter-spacing="1">STAGE 03 / 08</text>
+
+  <rect x="186" y="38" width="292" height="20" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="196" y="51" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" letter-spacing="1.2">TRACK: BOUNDARY · HIERARCHY · LATE POOLING</text>
+
+  
+  <text x="74" y="84" font-size="20" font-weight="800" fill="#0F172A" letter-spacing="0.3">03 — DOCUMENT CHUNKING &amp; CONTEXT PRESERVATION</text>
+  <text x="74" y="108" font-size="11.5" font-weight="500" fill="#475569">Stage 3 of 8 · Structural Boundaries, Parent–Child Granularity &amp; Late Chunking · Canonical Tokenizer Locked</text>
+
+  
+  <rect x="884" y="40" width="488" height="70" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="884" y="40" width="4" height="70" rx="2" fill="#4F46E5" />
+  <rect x="902" y="51" width="76" height="18" rx="3" fill="#EEF2FF" />
+  <text x="940" y="63" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle" letter-spacing="1">UPSTREAM</text>
+  <text x="988" y="63" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">STAGE 02 CLEANED DOCUMENT TREE</text>
+  <text x="902" y="93" font-size="11" font-weight="700" fill="#0F172A">INPUT ← 02 — TRIAGE CLEAN <tspan font-weight="500" fill="#475569">(CleanedDocumentTree + intent_label)</tspan></text>
+
+  
+  <line x1="720" y1="126" x2="720" y2="152" stroke="#4F46E5" stroke-width="1.5" marker-end="url(#arr-indigo)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="154" width="1344" height="226" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="154" width="5" height="226" rx="2.5" fill="#4F46E5" />
+
+  
+  <rect x="72" y="170" width="74" height="20" rx="4" fill="#EEF2FF" />
+  <text x="109" y="183" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle" letter-spacing="1">TRACK 01</text>
+  <text x="158" y="184" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="1">BOUNDARY DETECTION (INTENT-DRIVEN)</text>
+  <text x="488" y="183" font-size="9.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" letter-spacing="0.5">STRUCTURE FIRST · SEMANTICS AS FALLBACK</text>
+  <line x1="72" y1="198" x2="1372" y2="198" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="72" y="212" width="276" height="150" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="88" y="232" font-size="9.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">INTENT STRATEGY SWITCH</text>
+  <line x1="88" y1="241" x2="332" y2="241" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="88" y="252" width="84" height="26" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1" />
+  <text x="130" y="269" font-size="8.5" font-weight="800" fill="#4F46E5" text-anchor="middle">LEGAL</text>
+  <text x="184" y="269" font-size="9.5" font-weight="600" fill="#475569">→ Clause</text>
+
+  
+  <rect x="88" y="286" width="84" height="26" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1" />
+  <text x="130" y="303" font-size="8.5" font-weight="800" fill="#4F46E5" text-anchor="middle">MANUAL</text>
+  <text x="184" y="303" font-size="9.5" font-weight="600" fill="#475569">→ Procedure</text>
+
+  
+  <rect x="88" y="320" width="84" height="26" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1" />
+  <text x="130" y="337" font-size="8.5" font-weight="800" fill="#4F46E5" text-anchor="middle">REPORT</text>
+  <text x="184" y="337" font-size="9.5" font-weight="600" fill="#475569">→ Section</text>
+
+  
+  <path d="M 348 265 L 404 265" stroke="#4F46E5" stroke-width="1.5" fill="none" marker-end="url(#arr-indigo)" />
+  <path d="M 348 333 L 376 333 L 376 352 L 892 352 L 892 288 L 906 288" stroke="#64748B" stroke-width="1.25" stroke-dasharray="4 3" fill="none" marker-end="url(#arr)" />
+
+  
+  <rect x="406" y="212" width="470" height="128" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="406" y="212" width="3.5" height="128" rx="1.5" fill="#4F46E5" />
+  <text x="422" y="232" font-size="9.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">PRIMARY PATH — STRUCTURE FIRST</text>
+  <line x1="422" y1="241" x2="860" y2="241" stroke="#E2E8F0" stroke-width="1" />
+
+  <rect x="422" y="252" width="194" height="34" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="519" y="273" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">Heading Tree</text>
+
+  <line x1="616" y1="269" x2="664" y2="269" stroke="#4F46E5" stroke-width="1.35" marker-end="url(#arr-indigo)" />
+
+  <rect x="666" y="252" width="194" height="34" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="763" y="273" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">Paragraph Breaks</text>
+
+  <rect x="422" y="294" width="438" height="36" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.1" />
+  <text x="641" y="310" font-size="9" font-weight="800" fill="#4F46E5" text-anchor="middle" letter-spacing="0.4">PROTECTED ATOMIC ISLANDS</text>
+  <text x="641" y="323" font-size="8.5" font-weight="600" fill="#4338CA" text-anchor="middle">Tables · Code · Equations</text>
+
+  
+  <rect x="908" y="212" width="464" height="150" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4 3" />
+  <text x="924" y="232" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="0.4">FALLBACK GATE — SEMANTICS AS FALLBACK</text>
+  <line x1="924" y1="241" x2="1356" y2="241" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="922" y="258" width="130" height="58" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="987" y="282" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">Unstructured Wall</text>
+  <text x="987" y="301" font-size="8" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="middle">&gt; max_section_tokens</text>
+
+  <line x1="1052" y1="287" x2="1072" y2="287" stroke="#64748B" stroke-width="1.25" marker-end="url(#arr)" />
+
+  
+  <rect x="1074" y="258" width="128" height="58" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="1138" y="282" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">Cosine Dip</text>
+  <text x="1138" y="301" font-size="8" fill="#475569" text-anchor="middle">Adjacent sentence</text>
+
+  <line x1="1202" y1="287" x2="1222" y2="287" stroke="#64748B" stroke-width="1.25" marker-end="url(#arr)" />
+
+  
+  <rect x="1224" y="258" width="134" height="58" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="1291" y="282" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">Bounded Clamps</text>
+  <text x="1291" y="301" font-size="8" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="middle">[min_tokens, max_tokens]</text>
+
+  
+  <line x1="720" y1="380" x2="720" y2="394" stroke="#4F46E5" stroke-width="1.5" />
+  <line x1="448" y1="394" x2="1130" y2="394" stroke="#4F46E5" stroke-width="1.5" />
+  <circle cx="720" cy="394" r="3" fill="#4F46E5" />
+  <line x1="448" y1="394" x2="448" y2="410" stroke="#4F46E5" stroke-width="1.5" marker-end="url(#arr-indigo)" />
+  <line x1="1130" y1="394" x2="1130" y2="410" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="412" width="800" height="296" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="412" width="5" height="296" rx="2.5" fill="#4F46E5" />
+
+  <rect x="72" y="428" width="74" height="20" rx="4" fill="#EEF2FF" />
+  <text x="109" y="441" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle" letter-spacing="1">TRACK 02</text>
+  <text x="158" y="442" font-size="11.5" font-weight="800" fill="#0F172A" letter-spacing="0.6">PARENT–CHILD HIERARCHY (~300t / ~1500t)</text>
+  <text x="832" y="441" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">DECOUPLING RETRIEVAL UNIT FROM SYNTHESIS UNIT</text>
+  <line x1="72" y1="456" x2="832" y2="456" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <text x="68" y="544" font-size="8.5" font-weight="800" fill="#4F46E5" text-anchor="middle" transform="rotate(-90 68 544)">PARENT SYNTHESIS WINDOW (~1500t)</text>
+  <path d="M 92 472 L 80 472 L 80 616 L 92 616" fill="none" stroke="#4F46E5" stroke-width="2" />
+
+  
+  <rect x="100" y="470" width="732" height="148" rx="6" fill="#F8FAFC" stroke="#4F46E5" stroke-width="1.5" />
+  <text x="116" y="491" font-size="9.5" font-weight="800" fill="#4F46E5">parent_id = p_001 · Full Section + Surrounding Prose</text>
+  <line x1="116" y1="500" x2="816" y2="500" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <path d="M 122 514 L 112 514 L 112 602 L 122 602" fill="none" stroke="#64748B" stroke-width="1.5" />
+
+  
+  <rect x="130" y="510" width="162" height="94" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="211" y="534" font-size="9.5" font-weight="800" fill="#0F172A" text-anchor="middle">Child 1 (~300t)</text>
+  <text x="211" y="553" font-size="8.5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">chunk_id_1</text>
+  <rect x="142" y="566" width="138" height="24" rx="3" fill="#EEF2FF" />
+  <text x="211" y="581" font-size="8" font-weight="600" fill="#4338CA" text-anchor="middle">Indexed · Dense + Sparse</text>
+
+  
+  <rect x="304" y="510" width="162" height="94" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="385" y="534" font-size="9.5" font-weight="800" fill="#0F172A" text-anchor="middle">Child 2 (~300t)</text>
+  <text x="385" y="553" font-size="8.5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">chunk_id_2</text>
+
+  
+  <rect x="478" y="510" width="162" height="94" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="559" y="534" font-size="9.5" font-weight="800" fill="#0F172A" text-anchor="middle">Child 3 (~300t)</text>
+  <text x="559" y="553" font-size="8.5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">chunk_id_3</text>
+
+  
+  <rect x="652" y="510" width="162" height="94" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="733" y="534" font-size="9.5" font-weight="800" fill="#0F172A" text-anchor="middle">Child N (~300t)</text>
+  <text x="733" y="553" font-size="8.5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">chunk_id_n</text>
+
+  
+  <line x1="650" y1="618" x2="650" y2="634" stroke="#4F46E5" stroke-width="1.35" marker-end="url(#arr-indigo)" />
+  <rect x="468" y="636" width="364" height="58" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.2" />
+  <text x="650" y="654" font-size="9" font-weight="800" fill="#4F46E5" text-anchor="middle" letter-spacing="0.4">SIBLING DEDUPLICATION</text>
+  <text x="650" y="670" font-size="8.5" font-weight="600" fill="#3730A3" text-anchor="middle">Multiple child hits resolve to same parent_id</text>
+  <text x="650" y="684" font-size="8" font-weight="600" fill="#4F46E5" text-anchor="middle">No duplicate prompt tokens</text>
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="868" y="412" width="524" height="296" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="868" y="412" width="5" height="296" rx="2.5" fill="#0284C7" />
+
+  <rect x="892" y="428" width="74" height="20" rx="4" fill="#E0F2FE" />
+  <text x="929" y="441" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle" letter-spacing="1">TRACK 03</text>
+  <text x="978" y="442" font-size="11.5" font-weight="800" fill="#0F172A" letter-spacing="0.6">DUAL-PATH TABLE PIPELINE</text>
+  <text x="892" y="464" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">SEARCHABLE SUMMARY + FULL PAYLOAD RETURN</text>
+  <line x1="892" y1="474" x2="1372" y2="474" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="892" y="514" width="166" height="140" rx="6" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5" />
+  <text x="975" y="536" font-size="9" font-weight="800" fill="#0284C7" text-anchor="middle">CANONICAL TABLE</text>
+  <rect x="906" y="548" width="138" height="68" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="906" y1="566" x2="1044" y2="566" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="906" y1="584" x2="1044" y2="584" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="906" y1="600" x2="1044" y2="600" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="952" y1="548" x2="952" y2="616" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="998" y1="566" x2="998" y2="616" stroke="#CBD5E1" stroke-width="1" />
+  <text x="975" y="638" font-size="8" font-weight="600" fill="#475569" text-anchor="middle">rowspan / colspan preserved</text>
+
+  
+  <path d="M 1058 556 L 1084 556 L 1084 526 L 1106 526" stroke="#0284C7" stroke-width="1.5" fill="none" marker-end="url(#arr-sky)" />
+  <path d="M 1058 612 L 1084 612 L 1084 644 L 1106 644" stroke="#64748B" stroke-width="1.5" fill="none" marker-end="url(#arr)" />
+
+  
+  <rect x="1108" y="488" width="264" height="86" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.25" />
+  <rect x="1108" y="488" width="4" height="86" rx="2" fill="#0284C7" />
+  <text x="1240" y="509" font-size="9.5" font-weight="800" fill="#0284C7" text-anchor="middle">INDEX PATH</text>
+  <text x="1240" y="531" font-size="8.5" font-weight="500" fill="#0F172A" text-anchor="middle">NL Summary (title, headers, units, extrema)</text>
+  <rect x="1142" y="542" width="196" height="22" rx="3" fill="#E0F2FE" />
+  <text x="1240" y="556" font-size="8.5" font-weight="700" fill="#0284C7" text-anchor="middle">→ Indexed in Dense + Sparse</text>
+
+  
+  <rect x="1108" y="596" width="264" height="92" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3" />
+  <text x="1240" y="617" font-size="9.5" font-weight="800" fill="#0F172A" text-anchor="middle">GENERATION PATH</text>
+  <text x="1240" y="639" font-size="8.5" font-weight="500" fill="#475569" text-anchor="middle">Full Markdown/HTML payload → KV Store</text>
+  <rect x="1166" y="652" width="148" height="22" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="1240" y="666" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="middle">linked via chunk_id</text>
+
+  
+  <line x1="448" y1="708" x2="448" y2="722" stroke="#4F46E5" stroke-width="1.5" />
+  <line x1="1130" y1="708" x2="1130" y2="722" stroke="#0284C7" stroke-width="1.5" />
+  <line x1="448" y1="722" x2="1130" y2="722" stroke="#0D9488" stroke-width="1.5" />
+  <circle cx="720" cy="722" r="3" fill="#0D9488" />
+  <line x1="720" y1="722" x2="720" y2="736" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arr-teal)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="738" width="1344" height="282" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="738" width="5" height="282" rx="2.5" fill="#0D9488" />
+
+  
+  <rect x="72" y="754" width="74" height="20" rx="4" fill="#CCFBF1" />
+  <text x="109" y="767" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F766E" text-anchor="middle" letter-spacing="1">TRACK 04</text>
+  <text x="158" y="768" font-size="11.5" font-weight="800" fill="#0F172A" letter-spacing="0.8">LATE CHUNKING (SPAN POOLING OVER LONG-CONTEXT EMBEDDINGS)</text>
+  <text x="1372" y="767" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">DOCUMENT-LEVEL FORWARD PASS · TOKEN-LEVEL POOLING · ZERO LLM REWRITE COST</text>
+  <line x1="72" y1="782" x2="1372" y2="782" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <text x="72" y="805" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="0.4">INPUT TOKEN SEQUENCE (up to 8,192 tokens)</text>
+
+  
+  <path d="M 180 832 L 180 817 L 320 817 L 320 832" fill="none" stroke="#4F46E5" stroke-width="1.5" marker-start="url(#arr-indigo)" marker-end="url(#arr-indigo)" />
+  <rect x="186" y="806" width="128" height="15" rx="3" fill="#EEF2FF" />
+  <text x="250" y="816" font-size="8" font-weight="700" fill="#4F46E5" text-anchor="middle">Resolved via Self-Attention</text>
+
+  
+  <g transform="translate(72, 836)">
+    <rect x="0" y="0" width="64" height="30" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="32" y="19" font-size="9" font-weight="600" fill="#0F172A" text-anchor="middle">The</text>
+
+    <rect x="70" y="0" width="76" height="30" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5" />
+    <text x="108" y="19" font-size="9" font-weight="800" fill="#4F46E5" text-anchor="middle">agreement</text>
+
+    <rect x="152" y="0" width="64" height="30" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5" />
+    <text x="184" y="19" font-size="9" font-weight="800" fill="#4F46E5" text-anchor="middle">states</text>
+
+    <rect x="222" y="0" width="52" height="30" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5" />
+    <text x="248" y="19" font-size="9" font-weight="800" fill="#4F46E5" text-anchor="middle">it</text>
+
+    <rect x="280" y="0" width="58" height="30" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5" />
+    <text x="309" y="19" font-size="9" font-weight="800" fill="#4F46E5" text-anchor="middle">shall</text>
+
+    <rect x="344" y="0" width="60" height="30" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="374" y="19" font-size="9" font-weight="600" fill="#0F172A" text-anchor="middle">apply</text>
+
+    <rect x="410" y="0" width="48" height="30" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="434" y="19" font-size="9" font-weight="600" fill="#0F172A" text-anchor="middle">to</text>
+
+    <rect x="464" y="0" width="50" height="30" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="489" y="19" font-size="9" font-weight="600" fill="#0F172A" text-anchor="middle">all</text>
+
+    <rect x="520" y="0" width="66" height="30" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="553" y="19" font-size="9" font-weight="600" fill="#0F172A" text-anchor="middle">parties</text>
+
+    <text x="604" y="19" font-size="13" font-weight="700" fill="#64748B" text-anchor="middle">...</text>
+
+    <rect x="622" y="0" width="60" height="30" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+    <text x="652" y="19" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A" text-anchor="middle">T_n</text>
+  </g>
+
+  
+  <path d="M 142 870 L 142 878 L 288 878 L 288 870" fill="none" stroke="#4F46E5" stroke-width="1.75" />
+  <text x="215" y="891" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">span [2:4]</text>
+
+  <path d="M 294 870 L 294 878 L 410 878 L 410 870" fill="none" stroke="#4F46E5" stroke-width="1.75" />
+  <text x="352" y="891" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">span [5:7]</text>
+
+  
+  <line x1="180" y1="932" x2="180" y2="898" stroke="#4F46E5" stroke-width="1.2" stroke-dasharray="2 2" marker-end="url(#arr-indigo)" />
+  <line x1="256" y1="932" x2="256" y2="898" stroke="#4F46E5" stroke-width="1.2" stroke-dasharray="2 2" marker-end="url(#arr-indigo)" />
+  <line x1="320" y1="932" x2="320" y2="898" stroke="#4F46E5" stroke-width="1.2" stroke-dasharray="2 2" marker-end="url(#arr-indigo)" />
+  <line x1="381" y1="932" x2="381" y2="898" stroke="#4F46E5" stroke-width="1.2" stroke-dasharray="2 2" marker-end="url(#arr-indigo)" />
+
+  
+  <rect x="72" y="936" width="682" height="48" rx="6" fill="#0F172A" stroke="#0F172A" stroke-width="1.5" />
+  <text x="413" y="965" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">FULL-SEQUENCE SELF-ATTENTION (BIDIRECTIONAL)</text>
+
+  
+  <line x1="754" y1="960" x2="848" y2="960" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arr-teal)" />
+  <rect x="760" y="938" width="84" height="17" rx="3" fill="#CCFBF1" stroke="#99F6E4" stroke-width="0.8" />
+  <text x="802" y="949" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F766E" text-anchor="middle">h_1, h_2, ..., h_T</text>
+
+  
+  <rect x="850" y="922" width="246" height="76" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5" />
+  <text x="973" y="943" font-size="9.5" font-weight="800" fill="#4F46E5" text-anchor="middle">BOUNDARY SPAN POOLING</text>
+  <text x="973" y="962" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#3730A3" text-anchor="middle">MeanPool(h[start:end]) → L2 Norm</text>
+  <text x="973" y="981" font-size="8.5" font-weight="600" fill="#4F46E5" text-anchor="middle">Produces contextualized child vectors</text>
+
+  
+  <rect x="1114" y="802" width="258" height="196" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4 3" />
+  <text x="1130" y="824" font-size="9.5" font-weight="800" fill="#475569">NAIVE CHUNK-THEN-EMBED</text>
+  <line x1="1130" y1="833" x2="1356" y2="833" stroke="#E2E8F0" stroke-width="1" />
+  <text x="1130" y="856" font-size="8.5" font-weight="500" fill="#475569">• Chunk 1: "agreement states it"</text>
+  <text x="1130" y="880" font-size="8.5" font-weight="500" fill="#475569">• Chunk 2: "shall apply to all"</text>
+  <text x="1130" y="904" font-size="8.5" font-weight="500" fill="#475569">• No cross-boundary context</text>
+  <rect x="1126" y="922" width="234" height="32" rx="4" fill="#FEF2F2" stroke="#FECACA" stroke-width="0.9" />
+  <text x="1136" y="942" font-size="8.5" font-weight="700" fill="#B91C1C">• "it" has no antecedent</text>
+
+  
+  <line x1="720" y1="1020" x2="720" y2="1038" stroke="#0F172A" stroke-width="1.5" marker-end="url(#arr)" />
+
+  
+
+  
+  <rect x="370" y="1040" width="700" height="32" rx="16" fill="#0F172A" />
+  <circle cx="390" cy="1056" r="3.5" fill="#818CF8" />
+  <text x="720" y="1060" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.8">SINGLE CANONICAL TOKENIZER REGISTRY (Chunker ≡ Embedder ≡ Cross-Encoder)</text>
+
+  
+  <line x1="720" y1="1072" x2="720" y2="1088" stroke="#4F46E5" stroke-width="1.5" marker-end="url(#arr-indigo)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="1090" width="1344" height="78" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.75" />
+  </g>
+  <rect x="48" y="1090" width="1344" height="26" rx="8" fill="#0F172A" />
+  <rect x="48" y="1108" width="1344" height="8" fill="#0F172A" />
+  <circle cx="68" cy="1103" r="3.5" fill="#818CF8" />
+  <text x="80" y="1107" font-size="9.5" font-weight="800" fill="#FFFFFF" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" letter-spacing="1.5">OUTPUT BUS</text>
+  <text x="1372" y="1107" font-size="9" font-weight="600" fill="#94A3B8" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="end">STAGE 03 CHUNK ARTIFACTS</text>
+
+  <circle cx="76" cy="1136" r="4.5" fill="#4F46E5" />
+  <text x="90" y="1140" font-size="11.5" font-weight="800" fill="#0F172A">ChunkUnit[]</text>
+  <text x="90" y="1158" font-size="9" font-weight="500" fill="#475569" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace">chunk_id · parent_id · tenant_id · doc_version · token_span · index_text · gen_payload · page_anchors · bbox_list</text>
+
+  <rect x="1174" y="1128" width="198" height="26" rx="5" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+  <text x="1273" y="1145" font-size="10" font-weight="800" fill="#4F46E5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 04 — EMBED &amp; INDEX</text>
+</svg>

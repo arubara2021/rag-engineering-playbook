@@ -1,0 +1,398 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif">
+  <defs>
+    <style>
+      .title-main { font-size: 18px; font-weight: 700; letter-spacing: 2.2px; fill: #FFFFFF; }
+      .title-sub { font-size: 11px; font-weight: 400; letter-spacing: 0.3px; fill: #A1A1AA; }
+      .lane-tag { font-size: 9.5px; font-weight: 700; letter-spacing: 1.5px; }
+      .stage-hdr { font-size: 9.5px; font-weight: 700; letter-spacing: 1.2px; }
+      .node-title { font-size: 10.5px; font-weight: 600; fill: #F4F4F5; }
+      .node-sub { font-size: 8.8px; font-weight: 400; fill: #A1A1AA; font-family: 'JetBrains Mono', 'SF Mono', monospace; }
+      .pill-txt { font-size: 8.5px; font-weight: 600; letter-spacing: 0.7px; font-family: 'JetBrains Mono', 'SF Mono', monospace; }
+      .bus-txt { font-size: 9px; font-weight: 700; letter-spacing: 1.4px; font-family: 'JetBrains Mono', 'SF Mono', monospace; }
+
+      @keyframes dashIngest {
+        to { stroke-dashoffset: -24; }
+      }
+      @keyframes dashServe {
+        to { stroke-dashoffset: -24; }
+      }
+      @keyframes dashCtrl {
+        to { stroke-dashoffset: -24; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(0.75); }
+      }
+      @keyframes glowGate {
+        0%, 100% { stroke-opacity: 0.65; }
+        50% { stroke-opacity: 1; }
+      }
+
+      .flow-ingest {
+        stroke-dasharray: 6 6;
+        animation: dashIngest 1.1s linear infinite;
+      }
+      .flow-serve {
+        stroke-dasharray: 6 6;
+        animation: dashServe 0.95s linear infinite;
+      }
+      .flow-ctrl {
+        stroke-dasharray: 5 5;
+        animation: dashCtrl 1.3s linear infinite;
+      }
+      .pulse-live {
+        animation: pulseDot 1.8s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .gate-glow {
+        animation: glowGate 2.4s ease-in-out infinite;
+      }
+    </style>
+
+    <pattern id="blkGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1C1C21" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+
+    <radialGradient id="serveAmbient" cx="52%" cy="56%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.06" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glowSky" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowCyan" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowViolet" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <marker id="mSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 2 L 8.5 5 L 1 8 z" fill="#38BDF8" />
+    </marker>
+    <marker id="mCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 2 L 8.5 5 L 1 8 z" fill="#22D3EE" />
+    </marker>
+    <marker id="mEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 2 L 8.5 5 L 1 8 z" fill="#34D399" />
+    </marker>
+    <marker id="mViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 2 L 8.5 5 L 1 8 z" fill="#A78BFA" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1440" height="860" fill="#000000" />
+  <rect width="1440" height="860" fill="url(#blkGrid)" />
+  <rect width="1440" height="860" fill="url(#serveAmbient)" />
+
+  
+  <rect x="64" y="28" width="4" height="44" rx="2" fill="#38BDF8" />
+  <text x="80" y="46" class="title-main">RAG ARCHITECTURE</text>
+  <text x="80" y="66" class="title-sub">5 PDFs × 40 Pages Baseline → 1M Concurrent Tenants · Ingestion → Serving → Closed-Loop Control</text>
+
+  
+  <rect x="826" y="34" width="166" height="24" rx="12" fill="#0A0A0D" stroke="#38BDF8" stroke-width="0.9" />
+  <circle cx="840" cy="46" r="3.5" fill="#38BDF8" class="pulse-live" />
+  <text x="915" y="49" class="pill-txt" fill="#7DD3FC" text-anchor="middle">ANIMATED TOPOLOGY</text>
+
+  <rect x="1000" y="34" width="126" height="24" rx="12" fill="#0A0A0D" stroke="#22D3EE" stroke-width="0.9" />
+  <text x="1063" y="49" class="pill-txt" fill="#67E8F9" text-anchor="middle">ZERO SILENT DROPS</text>
+
+  <rect x="1134" y="34" width="132" height="24" rx="12" fill="#0A0A0D" stroke="#34D399" stroke-width="0.9" />
+  <text x="1200" y="49" class="pill-txt" fill="#6EE7B7" text-anchor="middle">ATTACHED ≠ VERIFIED</text>
+
+  <rect x="1274" y="34" width="136" height="24" rx="12" fill="#0A0A0D" stroke="#A78BFA" stroke-width="0.9" />
+  <text x="1342" y="49" class="pill-txt" fill="#C4B5FD" text-anchor="middle">RECALL DROP &gt; 5% GATE</text>
+
+  <line x1="64" y1="90" x2="1410" y2="90" stroke="#222228" stroke-width="1" />
+
+  
+  <rect x="64" y="106" width="1346" height="234" rx="10" fill="#070709" stroke="#222228" stroke-width="1" />
+  <rect x="64" y="106" width="4" height="234" rx="2" fill="#38BDF8" />
+  <text x="80" y="124" class="lane-tag" fill="#38BDF8">PLANE I · INGESTION (OFFLINE / ASYNC)</text>
+
+  
+  <rect x="76" y="136" width="134" height="186" rx="7" fill="#0A0A0D" stroke="#222228" stroke-width="1" />
+  <text x="90" y="153" class="stage-hdr" fill="#38BDF8">00 — INTAKE</text>
+  <rect x="88" y="164" width="110" height="54" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="143" y="185" class="node-title" text-anchor="middle">5 PDFs × 40p</text>
+  <text x="143" y="201" class="node-sub" text-anchor="middle">upload · baseline</text>
+  <rect x="88" y="228" width="110" height="48" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="143" y="248" class="node-title" text-anchor="middle">Schema &amp; MIME</text>
+  <text x="143" y="263" class="node-sub" text-anchor="middle">tenant_id · checksum</text>
+
+  
+  <line x1="210" y1="228" x2="242" y2="228" stroke="#38BDF8" stroke-width="1.4" marker-end="url(#mSky)" />
+
+  
+  <rect x="242" y="136" width="260" height="186" rx="7" fill="#0A0A0D" stroke="#222228" stroke-width="1" />
+  <text x="256" y="153" class="stage-hdr" fill="#38BDF8">01 — PARSE</text>
+  <rect x="254" y="163" width="236" height="46" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="266" y="181" class="node-title">Document Intent</text>
+  <text x="266" y="196" class="node-sub">meta + p1 · once · sets chunk/retrieval</text>
+
+  <rect x="254" y="215" width="236" height="46" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="266" y="233" class="node-title">Page Modality Router</text>
+  <text x="266" y="248" class="node-sub">text/scan/tbl/img → OCR/VLM escalated</text>
+
+  <rect x="254" y="267" width="236" height="46" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="266" y="285" class="node-title">Structure Reconstruction</text>
+  <text x="266" y="300" class="node-sub">heading tree · order · intact tbl+bbox</text>
+
+  
+  <line x1="502" y1="228" x2="534" y2="228" stroke="#38BDF8" stroke-width="1.4" marker-end="url(#mSky)" />
+
+  
+  <rect x="534" y="136" width="250" height="186" rx="7" fill="#0A0A0D" stroke="#222228" stroke-width="1" />
+  <text x="548" y="153" class="stage-hdr" fill="#38BDF8">02 — TRIAGE CLEAN</text>
+  <rect x="546" y="163" width="226" height="46" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="558" y="181" class="node-title">Detect</text>
+  <text x="558" y="196" class="node-sub">hdr/ftr freq · entropy · SimHash · inj</text>
+
+  <rect x="546" y="215" width="226" height="46" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="558" y="233" class="node-title">Route</text>
+  <text x="558" y="248" class="node-sub">rules → stats → LLM · clean bypass</text>
+
+  <rect x="546" y="267" width="226" height="46" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="558" y="285" class="node-title">Audit</text>
+  <text x="558" y="300" class="node-sub">logged w/ reason · offset lock</text>
+
+  
+  <line x1="784" y1="228" x2="816" y2="228" stroke="#38BDF8" stroke-width="1.4" marker-end="url(#mSky)" />
+
+  
+  <rect x="816" y="136" width="270" height="186" rx="7" fill="#0A0A0D" stroke="#38BDF8" stroke-width="0.85" class="gate-glow" />
+  <text x="830" y="153" class="stage-hdr" fill="#38BDF8">03 — CHUNK</text>
+
+  <rect x="828" y="163" width="118" height="72" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="838" y="180" class="node-title">Boundary</text>
+  <text x="838" y="195" class="node-sub">struct 1st</text>
+  <text x="838" y="208" class="node-sub">sem fallback</text>
+
+  <rect x="954" y="163" width="120" height="72" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="964" y="180" class="node-title">Parent–Child</text>
+  <text x="964" y="195" class="node-sub">~300t child</text>
+  <text x="964" y="208" class="node-sub">~1500t parent</text>
+
+  <rect x="828" y="242" width="118" height="71" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="838" y="259" class="node-title">Table Path</text>
+  <text x="838" y="274" class="node-sub">sum search</text>
+  <text x="838" y="287" class="node-sub">full returned</text>
+
+  <rect x="954" y="242" width="120" height="71" rx="5" fill="#101014" stroke="#38BDF8" stroke-width="1" />
+  <text x="964" y="259" class="node-title">Late Chunking</text>
+  <text x="964" y="274" class="node-sub">span pool</text>
+  <text x="964" y="287" class="node-sub">long-ctx h_t</text>
+
+  
+  <line x1="1086" y1="228" x2="1118" y2="228" stroke="#38BDF8" stroke-width="1.4" marker-end="url(#mSky)" />
+
+  
+  <rect x="1118" y="136" width="278" height="186" rx="7" fill="#0A0A0D" stroke="#38BDF8" stroke-width="0.85" class="gate-glow" />
+  <text x="1132" y="153" class="stage-hdr" fill="#38BDF8">04 — EMBED &amp; INDEX</text>
+
+  <rect x="1130" y="163" width="122" height="72" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="1140" y="180" class="node-title">Representation</text>
+  <text x="1140" y="195" class="node-sub">1-vec default</text>
+  <text x="1140" y="208" class="node-sub">multi-vec resv</text>
+
+  <rect x="1260" y="163" width="124" height="72" rx="5" fill="#101014" stroke="#38BDF8" stroke-width="1" />
+  <text x="1270" y="180" class="node-title">Compression</text>
+  <text x="1270" y="195" class="node-sub">MRL→1b→rescore</text>
+  <text x="1270" y="208" class="node-sub">RAM/tenant</text>
+
+  <rect x="1130" y="242" width="122" height="71" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="1140" y="259" class="node-title">Index Family</text>
+  <text x="1140" y="274" class="node-sub">HNSW·IVF·Disk</text>
+  <text x="1140" y="287" class="node-sub">shard, 3 rep</text>
+
+  <rect x="1260" y="242" width="124" height="71" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="1270" y="259" class="node-title">Sparse Path</text>
+  <text x="1270" y="274" class="node-sub">BM25/SPLADE</text>
+  <text x="1270" y="287" class="node-sub">shared chunk_id</text>
+
+  
+  <line x1="210" y1="228" x2="242" y2="228" stroke="#7DD3FC" stroke-width="2" class="flow-ingest" />
+  <line x1="502" y1="228" x2="534" y2="228" stroke="#7DD3FC" stroke-width="2" class="flow-ingest" />
+  <line x1="784" y1="228" x2="816" y2="228" stroke="#7DD3FC" stroke-width="2" class="flow-ingest" />
+  <line x1="1086" y1="228" x2="1118" y2="228" stroke="#7DD3FC" stroke-width="2" class="flow-ingest" />
+
+  
+  <rect x="64" y="356" width="1346" height="266" rx="10" fill="#07070A" stroke="#222228" stroke-width="1" />
+  <rect x="64" y="356" width="4" height="266" rx="2" fill="#22D3EE" />
+  <text x="80" y="374" class="lane-tag" fill="#22D3EE">PLANE II · SERVING (&lt;150ms RETRIEVAL P99)</text>
+
+  
+  <rect x="76" y="454" width="110" height="68" rx="10" fill="#101014" stroke="#22D3EE" stroke-width="1.2" />
+  <text x="131" y="484" class="node-title" text-anchor="middle">User Query</text>
+  <text x="131" y="500" class="node-sub" text-anchor="middle">tenant·doc_ver</text>
+
+  <line x1="186" y1="488" x2="228" y2="488" stroke="#22D3EE" stroke-width="1.4" marker-end="url(#mCyan)" />
+
+  
+  <rect x="228" y="384" width="290" height="226" rx="7" fill="#0A0A0D" stroke="#222228" stroke-width="1" />
+  <text x="242" y="401" class="stage-hdr" fill="#22D3EE">05 — CACHE · UNDERSTAND · ROUTE</text>
+
+  
+  <path d="M 278 456 C 278 410, 488 410, 488 456" fill="none" stroke="#34D399" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#mEmerald)" />
+  <text x="383" y="418" class="pill-txt" fill="#34D399" text-anchor="middle">FAST HIT (&lt;10ms · NO LLM)</text>
+
+  
+  <polygon points="278,456 322,478 278,500 234,478" fill="#081A24" stroke="#22D3EE" stroke-width="1.2" />
+  <text x="278" y="481" class="pill-txt" fill="#67E8F9" text-anchor="middle">CACHE</text>
+  <rect x="330" y="456" width="176" height="44" rx="5" fill="#101014" stroke="#22D3EE" stroke-width="0.9" />
+  <text x="340" y="474" class="node-title">Semantic Cache</text>
+  <text x="340" y="489" class="node-sub">MRL+guard · doc_ver · miss path</text>
+
+  <rect x="240" y="508" width="128" height="90" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="250" y="525" class="node-title">Query Understand</text>
+  <text x="250" y="540" class="node-sub">rewrite·expand</text>
+  <text x="250" y="553" class="node-sub">decompose</text>
+  <text x="250" y="568" class="node-sub" fill="#67E8F9">gated, never all</text>
+
+  <rect x="376" y="508" width="130" height="90" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="386" y="525" class="node-title">Adaptive Router</text>
+  <text x="386" y="540" class="node-sub">tier→k·MMR·hop</text>
+  <text x="386" y="553" class="node-sub">misroute fallback</text>
+  <text x="386" y="568" class="node-sub" fill="#FBBF24">explicit escape</text>
+
+  
+  <line x1="518" y1="488" x2="546" y2="488" stroke="#22D3EE" stroke-width="1.4" marker-end="url(#mCyan)" />
+
+  
+  <rect x="546" y="384" width="410" height="226" rx="7" fill="#0A0A0D" stroke="#22D3EE" stroke-width="0.85" class="gate-glow" />
+  <text x="560" y="401" class="stage-hdr" fill="#22D3EE">06 — HYBRID RETRIEVAL</text>
+
+  
+  <rect x="558" y="414" width="188" height="84" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="568" y="431" class="node-title">Dense Retrieval</text>
+  <text x="568" y="446" class="node-sub">sharded ANN · top-k/shard</text>
+  <text x="568" y="459" class="node-sub">coord merge · tenant pushed</text>
+  <text x="568" y="474" class="node-sub" fill="#67E8F9">filter-aware traversal</text>
+
+  
+  <rect x="756" y="414" width="188" height="84" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="766" y="431" class="node-title">Sparse Retrieval</text>
+  <text x="766" y="446" class="node-sub">BM25 / learned sparse</text>
+  <text x="766" y="459" class="node-sub">exact codes · clauses</text>
+  <text x="766" y="474" class="node-sub" fill="#67E8F9">rare strings · shared IDs</text>
+
+  
+  <line x1="652" y1="498" x2="710" y2="524" stroke="#22D3EE" stroke-width="1.2" marker-end="url(#mCyan)" />
+  <line x1="850" y1="498" x2="792" y2="524" stroke="#22D3EE" stroke-width="1.2" marker-end="url(#mCyan)" />
+
+  <rect x="558" y="526" width="386" height="72" rx="5" fill="#101014" stroke="#22D3EE" stroke-width="1" />
+  <text x="751" y="546" class="node-title" text-anchor="middle">RRF Fusion → Cross-Encoder Rerank</text>
+  <text x="751" y="562" class="node-sub" text-anchor="middle">top 30–50 · sigmoid calibrated · fusion measured per query</text>
+  <text x="751" y="577" class="node-sub" text-anchor="middle" fill="#67E8F9">not assumed · feeds parent &amp; intact table hydration</text>
+
+  
+  <line x1="956" y1="488" x2="984" y2="488" stroke="#34D399" stroke-width="1.4" marker-end="url(#mEmerald)" />
+
+  
+  <rect x="984" y="384" width="412" height="226" rx="7" fill="#0A0A0D" stroke="#34D399" stroke-width="0.9" class="gate-glow" />
+  <text x="998" y="401" class="stage-hdr" fill="#34D399">07 — GENERATION</text>
+
+  <rect x="996" y="413" width="388" height="72" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="1008" y="430" class="node-title">Orchestrator + Escalation Ladder</text>
+  <text x="1008" y="445" class="node-sub">sufficiency check → low-cost retrieval</text>
+  <text x="1008" y="458" class="node-sub">→ full-document read → extra hop</text>
+  <text x="1008" y="472" class="node-sub" fill="#6EE7B7">grounded escalation on low confidence</text>
+
+  <rect x="996" y="492" width="190" height="106" rx="5" fill="#101014" stroke="#34D399" stroke-width="0.9" />
+  <text x="1006" y="509" class="node-title">Verified Citations</text>
+  <text x="1006" y="524" class="node-sub">every claim verified</text>
+  <text x="1006" y="537" class="node-sub" fill="#6EE7B7">attached ≠ verified</text>
+  <text x="1006" y="551" class="node-sub">NLI + page + bbox</text>
+  <text x="1006" y="565" class="node-sub">abstains if unsupported</text>
+
+  <rect x="1194" y="492" width="190" height="106" rx="5" fill="#101014" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="1204" y="509" class="node-title">Budget &amp; Model Tier</text>
+  <text x="1204" y="524" class="node-sub">per-request token cap</text>
+  <text x="1204" y="537" class="node-sub">per-tenant quota</text>
+  <text x="1204" y="551" class="node-sub" fill="#6EE7B7">model tier chosen</text>
+  <text x="1204" y="565" class="node-sub">not fixed · 1M scale</text>
+
+  
+  <line x1="186" y1="488" x2="228" y2="488" stroke="#67E8F9" stroke-width="2" class="flow-serve" />
+  <line x1="518" y1="488" x2="546" y2="488" stroke="#67E8F9" stroke-width="2" class="flow-serve" />
+  <line x1="956" y1="488" x2="984" y2="488" stroke="#6EE7B7" stroke-width="2" class="flow-serve" />
+  <path d="M 278 456 C 278 410, 488 410, 488 456" fill="none" stroke="#6EE7B7" stroke-width="1.8" class="flow-serve" />
+
+  
+  <line x1="373" y1="622" x2="373" y2="652" stroke="#A78BFA" stroke-width="1.1" stroke-dasharray="3 3" marker-end="url(#mViolet)" />
+  <line x1="751" y1="622" x2="751" y2="652" stroke="#A78BFA" stroke-width="1.1" stroke-dasharray="3 3" marker-end="url(#mViolet)" />
+  <line x1="1190" y1="622" x2="1190" y2="652" stroke="#A78BFA" stroke-width="1.1" stroke-dasharray="3 3" marker-end="url(#mViolet)" />
+
+  
+  <rect x="64" y="652" width="1346" height="130" rx="10" fill="#08070C" stroke="#222228" stroke-width="1" />
+  <rect x="64" y="652" width="4" height="130" rx="2" fill="#A78BFA" />
+  <text x="80" y="670" class="lane-tag" fill="#A78BFA">PLANE III · 08 — CONTROL LOOP</text>
+
+  
+  <rect x="78" y="680" width="254" height="88" rx="6" fill="#0E0E14" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="90" y="698" class="node-title">1. Attribution</text>
+  <text x="90" y="714" class="node-sub">every failure traced</text>
+  <text x="90" y="728" class="node-sub">to exact stage 01–07</text>
+
+  <rect x="342" y="680" width="254" height="88" rx="6" fill="#0E0E14" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="354" y="698" class="node-title">2. Silent Gates</text>
+  <text x="354" y="714" class="node-sub">retrieval · context ·</text>
+  <text x="354" y="728" class="node-sub">citation drift checks</text>
+
+  <rect x="606" y="680" width="254" height="88" rx="6" fill="#0E0E14" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="618" y="698" class="node-title">3. Versioned Rollout</text>
+  <text x="618" y="714" class="node-sub">index · model · prompt</text>
+  <text x="618" y="728" class="node-sub" fill="#C4B5FD">rollback trigger wired</text>
+
+  <rect x="870" y="680" width="254" height="88" rx="6" fill="#0E0E14" stroke="#2A2A32" stroke-width="0.9" />
+  <text x="882" y="698" class="node-title">4. Feedback</text>
+  <text x="882" y="714" class="node-sub">correction lag</text>
+  <text x="882" y="728" class="node-sub">is measured</text>
+
+  <rect x="1134" y="680" width="262" height="88" rx="6" fill="#0E0E14" stroke="#A78BFA" stroke-width="1.1" class="gate-glow" />
+  <text x="1146" y="698" class="node-title">5. Golden Set</text>
+  <text x="1146" y="714" class="node-sub" fill="#FBBF24">recall drop &gt; 5%</text>
+  <text x="1146" y="728" class="node-sub" fill="#FBBF24">fails the release</text>
+
+  
+  <path d="M 78 724 L 34 724 L 34 228 L 814 228" fill="none" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#mViolet)" />
+  <path d="M 78 724 L 34 724 L 34 228 L 814 228" fill="none" stroke="#DDD6FE" stroke-width="1.6" class="flow-ctrl" />
+
+  <rect x="64" y="796" width="1346" height="44" rx="8" fill="#09080E" stroke="#2A2A32" stroke-width="1" />
+  <circle cx="88" cy="818" r="4" fill="#A78BFA" class="pulse-live" />
+  <text x="104" y="821" class="bus-txt" fill="#C4B5FD">CLOSED-LOOP FEEDBACK RETURN → RETUNE CHUNKING · EMBEDDING · INDEX</text>
+  <text x="1392" y="821" class="node-sub" fill="#A1A1AA" text-anchor="end">shadow re-index · cache purge · rollback guard</text>
+
+  
+  <circle r="3.5" fill="#38BDF8" filter="url(#glowSky)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 210 228 L 242 228 L 502 228 L 534 228 L 784 228 L 816 228 L 1086 228 L 1118 228" />
+  </circle>
+  <circle r="3.5" fill="#22D3EE" filter="url(#glowCyan)">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 186 488 L 228 488 L 278 488 L 330 488 L 518 488 L 546 488 L 956 488 L 984 488" />
+  </circle>
+  <circle r="3" fill="#34D399" filter="url(#glowCyan)">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 278 456 C 278 410, 488 410, 488 456" />
+  </circle>
+  <circle r="3.2" fill="#A78BFA" filter="url(#glowViolet)">
+    <animateMotion dur="5.2s" repeatCount="indefinite" path="M 78 724 L 34 724 L 34 228 L 814 228" />
+  </circle>
+</svg>

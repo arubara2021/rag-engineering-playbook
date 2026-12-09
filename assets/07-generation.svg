@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1280" width="1440" height="1280" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+
+    
+    <linearGradient id="top-bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+
+    
+    <filter id="card-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05" />
+    </filter>
+
+    
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0284C7" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#4F46E5" />
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0D9488" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1440" height="1280" fill="#F8FAFC" />
+  <rect width="1440" height="1280" fill="url(#dot-grid)" />
+  <rect width="1440" height="5" fill="url(#top-bar-grad)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="24" width="1344" height="102" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="24" width="6" height="102" rx="3" fill="#0F172A" />
+
+  
+  <rect x="74" y="38" width="104" height="20" rx="4" fill="#0F172A" />
+  <circle cx="86" cy="48" r="3" fill="#38BDF8" />
+  <text x="96" y="51" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#FFFFFF" letter-spacing="1">STAGE 07 / 08</text>
+
+  <rect x="186" y="38" width="290" height="20" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="196" y="51" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" letter-spacing="1.2">TRACK: ORCHESTRATE · SYNTHESIZE · VERIFY</text>
+
+  
+  <text x="74" y="84" font-size="18.5" font-weight="800" fill="#0F172A" letter-spacing="0.2">07 — ORCHESTRATED GENERATION, ESCALATION LADDER &amp; VERIFIED CITATIONS</text>
+  <text x="74" y="108" font-size="11.5" font-weight="500" fill="#475569">Stage 7 of 8 · Sufficiency-Gated Synthesis, NLI Claim Verification &amp; Two-Level Token Governance</text>
+
+  
+  <rect x="920" y="40" width="452" height="70" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="920" y="40" width="4" height="70" rx="2" fill="#0284C7" />
+  <rect x="938" y="51" width="76" height="18" rx="3" fill="#E0F2FE" />
+  <text x="976" y="63" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle" letter-spacing="1">UPSTREAM</text>
+  <text x="1024" y="63" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">STAGE 06 VERIFIED EVIDENCE</text>
+  <text x="938" y="93" font-size="10.5" font-weight="700" fill="#0F172A">INPUT ← 06 — HYBRID RETRIEVAL <tspan font-weight="500" fill="#475569">(RankedEvidenceSet + Plan)</tspan></text>
+
+  
+  <line x1="720" y1="126" x2="720" y2="150" stroke="#4F46E5" stroke-width="1.5" marker-end="url(#arr-indigo)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="152" width="1344" height="148" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="152" width="5" height="148" rx="2.5" fill="#4F46E5" />
+
+  
+  <rect x="72" y="168" width="98" height="20" rx="4" fill="#EEF2FF" />
+  <text x="121" y="181" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle" letter-spacing="0.8">COMPONENT 03</text>
+  <text x="182" y="182" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.8">TOKEN BUDGETING &amp; DYNAMIC MODEL TIERING</text>
+  <text x="1372" y="181" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">TWO-LEVEL GOVERNANCE · MODEL TIER CHOSEN, NOT FIXED</text>
+  <line x1="72" y1="196" x2="1372" y2="196" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="72" y="208" width="404" height="76" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="88" y="227" font-size="9" font-weight="800" fill="#0F172A">PER-REQUEST TOKEN KNAPSACK</text>
+  
+  <rect x="88" y="236" width="68" height="14" rx="2" fill="#0F172A" />
+  <rect x="160" y="236" width="144" height="14" rx="2" fill="#475569" />
+  <rect x="308" y="236" width="64" height="14" rx="2" fill="#94A3B8" />
+  <rect x="376" y="236" width="84" height="14" rx="2" fill="#0284C7" />
+  <text x="88" y="268" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" letter-spacing="0.6">SYS · EVIDENCE · REASON · OUT</text>
+
+  
+  <line x1="476" y1="246" x2="502" y2="246" stroke="#4F46E5" stroke-width="1.4" marker-end="url(#arr-indigo)" />
+
+  
+  <rect x="504" y="208" width="404" height="76" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="520" y="227" font-size="9" font-weight="800" fill="#0F172A">PER-TENANT RATE GOVERNANCE</text>
+  <text x="520" y="247" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">distributed token-bucket · TPM · TPD · cached-prefix</text>
+  <text x="520" y="267" font-size="8.5" font-weight="500" fill="#475569">no noisy-neighbor starvation at 1M tenants</text>
+
+  
+  <line x1="908" y1="246" x2="934" y2="246" stroke="#0284C7" stroke-width="1.4" marker-end="url(#arr-sky)" />
+
+  
+  <rect x="936" y="208" width="436" height="76" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.4" />
+  <rect x="936" y="208" width="4" height="76" rx="2" fill="#0284C7" />
+  <text x="952" y="227" font-size="9" font-weight="800" fill="#0284C7">DYNAMIC MODEL TIER SELECTOR</text>
+  <text x="952" y="247" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A">SLM Critic / Factoid → Mid Workhorse → Frontier Reasoning</text>
+  <text x="952" y="267" font-size="8.5" font-weight="600" fill="#0284C7">chosen by tier · context size · latency SLA · remaining budget</text>
+
+  
+  <line x1="720" y1="300" x2="720" y2="324" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="326" width="1344" height="432" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="326" width="5" height="432" rx="2.5" fill="#0284C7" />
+
+  
+  <rect x="72" y="342" width="98" height="20" rx="4" fill="#E0F2FE" />
+  <text x="121" y="355" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle" letter-spacing="0.8">COMPONENT 01</text>
+  <text x="182" y="356" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.8">ORCHESTRATOR + ESCALATION LADDER</text>
+  <text x="1372" y="355" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">SUFFICIENT-CONTEXT CHECK · ASCENDING RUNGS · BOUNDED HOPS</text>
+  <line x1="72" y1="370" x2="1372" y2="370" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <polygon points="168,382 254,480 168,578 82,480" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8" />
+  <text x="168" y="454" font-size="9" font-weight="800" fill="#0284C7" text-anchor="middle">SUFFICIENT</text>
+  <text x="168" y="468" font-size="9" font-weight="800" fill="#0284C7" text-anchor="middle">CONTEXT</text>
+  <text x="168" y="482" font-size="9" font-weight="800" fill="#0284C7" text-anchor="middle">CHECK</text>
+  <text x="168" y="502" font-size="7.5" font-weight="600" fill="#0F172A" text-anchor="middle">reranker + entity coverage</text>
+  <text x="168" y="514" font-size="7.5" font-weight="600" fill="#0F172A" text-anchor="middle">+ SLM critic</text>
+
+  
+  <line x1="168" y1="578" x2="168" y2="634" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)" />
+  <rect x="72" y="636" width="192" height="106" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3" />
+  <text x="168" y="662" font-size="8.5" font-weight="800" fill="#0F172A" text-anchor="middle">INSUFFICIENT /</text>
+  <text x="168" y="676" font-size="8.5" font-weight="800" fill="#0F172A" text-anchor="middle">UNANSWERABLE</text>
+  <line x1="88" y1="686" x2="248" y2="686" stroke="#E2E8F0" stroke-width="1" />
+  <text x="168" y="706" font-size="8" font-weight="600" fill="#475569" text-anchor="middle">Calibrated Abstention ·</text>
+  <text x="168" y="721" font-size="8" font-weight="600" fill="#475569" text-anchor="middle">zero hallucinated guesses</text>
+
+  
+  <path d="M 254 480 L 274 480 L 274 434 L 292 434" stroke="#0284C7" stroke-width="1.5" fill="none" marker-end="url(#arr-sky)" />
+
+  
+  
+  <rect x="294" y="382" width="516" height="104" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5" />
+  <rect x="294" y="382" width="4.5" height="104" rx="2" fill="#0284C7" />
+  <text x="312" y="405" font-size="9.5" font-weight="800" fill="#0284C7">RUNG 1 · LOW-COST RETRIEVAL SYNTHESIS</text>
+  <text x="312" y="427" font-size="9" font-weight="500" fill="#0F172A">Single-pass over deduplicated ~1500t parent chunks + intact tables</text>
+  <text x="312" y="465" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A">TTFT &lt; 400ms · edge-anchored context · XML injection isolation</text>
+
+  
+  <line x1="552" y1="486" x2="552" y2="508" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2" marker-end="url(#arr)" />
+
+  
+  <rect x="294" y="510" width="516" height="104" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.1" />
+  <rect x="294" y="510" width="4.5" height="104" rx="2" fill="#475569" />
+  <text x="312" y="533" font-size="9.5" font-weight="800" fill="#0F172A">RUNG 2 · FULL-DOCUMENT READ ESCALATION</text>
+  <text x="312" y="555" font-size="9" font-weight="500" fill="#475569">Triggered when cross-section / global queries fail Rung 1 sufficiency</text>
+  <text x="312" y="593" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">Loads canonical parsed document via prefix / prompt cache</text>
+
+  
+  <line x1="552" y1="614" x2="552" y2="636" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2" marker-end="url(#arr)" />
+
+  
+  <rect x="294" y="638" width="516" height="104" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3" />
+  <rect x="294" y="638" width="4.5" height="104" rx="2" fill="#4F46E5" />
+  <text x="312" y="661" font-size="9.5" font-weight="800" fill="#0F172A">RUNG 3 · EXTRA-HOP ITERATIVE RETRIEVAL</text>
+  <text x="312" y="683" font-size="9" font-weight="500" fill="#475569">Gap analysis → targeted sub-queries (max_hops bounded)</text>
+  <text x="312" y="721" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">Merges new provenance spans → re-synthesizes</text>
+
+  
+  <path d="M 810 690 L 842 690 L 842 562 L 812 562" stroke="#4F46E5" stroke-width="1.4" fill="none" marker-end="url(#arr-indigo)" />
+  <rect x="822" y="615" width="46" height="20" rx="4" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9" />
+  <text x="845" y="628" font-size="8" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">→ 06</text>
+
+  
+  <rect x="886" y="382" width="486" height="360" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="904" y="405" font-size="9.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">LADDER HARD LIMITS</text>
+  <line x1="904" y1="414" x2="1354" y2="414" stroke="#E2E8F0" stroke-width="1" />
+  <text x="904" y="436" font-size="9" font-weight="500" fill="#475569">• max_hops strictly enforced</text>
+  <text x="904" y="458" font-size="9" font-weight="500" fill="#475569">• wall-clock timeout per request</text>
+  <text x="904" y="480" font-size="9" font-weight="500" fill="#475569">• prompt-cache thrash detection</text>
+  <text x="904" y="502" font-size="9" font-weight="500" fill="#475569">• circuit breaker per model tier</text>
+
+  <line x1="904" y1="520" x2="1354" y2="520" stroke="#CBD5E1" stroke-width="1" />
+
+  <text x="904" y="544" font-size="9.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">CONTEXT PACKING POLICY</text>
+  <text x="904" y="566" font-size="9" font-weight="500" fill="#475569">Highest-salience at edges (defeats lost-in-the-middle)</text>
+  <text x="904" y="588" font-size="9" font-weight="500" fill="#475569">Mid-position for supplementary context</text>
+  <text x="904" y="610" font-size="9" font-weight="500" fill="#475569">XML/role delimiters separate trusted vs untrusted</text>
+  <rect x="904" y="624" width="276" height="22" rx="4" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="0.9" />
+  <text x="1042" y="638" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle">Output PII/secret redaction enforced</text>
+
+  <line x1="904" y1="676" x2="1354" y2="676" stroke="#E2E8F0" stroke-width="1" />
+  <text x="904" y="704" font-size="8.5" font-weight="600" fill="#475569">Sufficiency thresholds calibrated on golden set · not copied</text>
+
+  
+  <line x1="720" y1="758" x2="720" y2="782" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arr-teal)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="784" width="1344" height="320" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="784" width="5" height="320" rx="2.5" fill="#0D9488" />
+
+  
+  <rect x="72" y="800" width="98" height="20" rx="4" fill="#CCFBF1" />
+  <text x="121" y="813" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F766E" text-anchor="middle" letter-spacing="0.8">COMPONENT 02</text>
+  <text x="182" y="814" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.8">CLAIM-LEVEL CITATION VERIFICATION</text>
+  <text x="1372" y="813" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">ATTACHED CITATION ≠ VERIFIED CITATION · NLI ENTAILMENT GATE</text>
+  <line x1="72" y1="828" x2="1372" y2="828" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="72" y="840" width="1300" height="32" rx="5" fill="#0F172A" />
+  <text x="722" y="860" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.1">INVARIANT: EVERY CLAIM MUST BE ENTAILED BY ITS CITED SOURCE SPAN</text>
+
+  
+  <rect x="72" y="886" width="402" height="200" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="88" y="909" font-size="9.5" font-weight="800" fill="#0F172A">STEP 1 · ATOMIC CLAIM SEGMENTATION</text>
+  <line x1="88" y1="918" x2="458" y2="918" stroke="#E2E8F0" stroke-width="1" />
+  <text x="88" y="940" font-size="9" font-weight="600" fill="#475569">Generated draft split into atomic claims:</text>
+  <text x="88" y="964" font-size="9" font-weight="500" fill="#475569">• factual statements</text>
+  <text x="88" y="986" font-size="9" font-weight="500" fill="#475569">• numeric figures</text>
+  <text x="88" y="1008" font-size="9" font-weight="500" fill="#475569">• clause references</text>
+  <rect x="88" y="1044" width="290" height="22" rx="4" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="0.9" />
+  <text x="233" y="1058" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle">each bound to candidate chunk_id + span</text>
+
+  
+  <line x1="474" y1="986" x2="504" y2="986" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+  <rect x="506" y="886" width="414" height="200" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5" />
+  <rect x="506" y="886" width="4.5" height="200" rx="2" fill="#0284C7" />
+  <text x="524" y="909" font-size="9.5" font-weight="800" fill="#0284C7">STEP 2 · NLI GROUNDEDNESS VERIFIER</text>
+  <line x1="524" y1="918" x2="904" y2="918" stroke="#BAE6FD" stroke-width="1" />
+  <text x="524" y="942" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A">premise = cited source span</text>
+  <text x="524" y="962" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A">hypothesis = atomic claim</text>
+  <text x="524" y="990" font-size="9" font-weight="500" fill="#475569">Fast NLI model (MiniCheck / cross-encoder)</text>
+  <text x="524" y="1012" font-size="9" font-weight="600" fill="#0F172A">Returns: entailed · neutral · contradicted</text>
+  <rect x="524" y="1044" width="278" height="22" rx="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.9" />
+  <text x="663" y="1058" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle">parallel across claims · &lt;80ms per claim</text>
+
+  
+  <line x1="920" y1="986" x2="950" y2="986" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arr-teal)" />
+
+  
+  <rect x="952" y="886" width="420" height="200" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.1" />
+  <text x="968" y="909" font-size="9.5" font-weight="800" fill="#0F172A">STEP 3 · REMEDIATION POLICY</text>
+  <line x1="968" y1="918" x2="1356" y2="918" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="968" y="936" width="96" height="24" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="1" />
+  <text x="1016" y="951" font-size="8" font-weight="800" fill="#0284C7" text-anchor="middle">ENTAILED</text>
+  <text x="1074" y="951" font-size="8.5" font-weight="600" fill="#0F172A">→ bind doc_id + page + bbox + quote span</text>
+
+  
+  <rect x="968" y="982" width="96" height="24" rx="4" fill="#FFFFFF" stroke="#64748B" stroke-width="1" stroke-dasharray="3 2" />
+  <text x="1016" y="997" font-size="8" font-weight="800" fill="#475569" text-anchor="middle">NEUTRAL</text>
+  <text x="1074" y="997" font-size="8.5" font-weight="500" fill="#475569">→ stripped or hedged · escalation retry</text>
+
+  
+  <rect x="968" y="1028" width="96" height="24" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.1" />
+  <text x="1016" y="1043" font-size="8" font-weight="800" fill="#DC2626" text-anchor="middle">CONTRADICTED</text>
+  <text x="1074" y="1043" font-size="8.5" font-weight="700" fill="#0F172A">→ hard rejected before emission</text>
+
+  
+  <line x1="720" y1="1104" x2="720" y2="1132" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="1134" width="1344" height="118" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.75" />
+  </g>
+  <rect x="48" y="1134" width="1344" height="26" rx="8" fill="#0F172A" />
+  <rect x="48" y="1152" width="1344" height="8" fill="#0F172A" />
+  <circle cx="68" cy="1147" r="3.5" fill="#38BDF8" />
+  <text x="80" y="1151" font-size="9.5" font-weight="800" fill="#FFFFFF" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" letter-spacing="1.5">OUTPUT BUS</text>
+  <text x="1372" y="1151" font-size="9" font-weight="600" fill="#94A3B8" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="end">STAGE 07 VERIFIED GENERATION, CACHE ADMISSION &amp; TELEMETRY</text>
+
+  
+  <circle cx="74" cy="1182" r="4.5" fill="#0284C7" />
+  <text x="88" y="1186" font-size="10.5" font-weight="800" fill="#0F172A">VerifiedGenerationResponse</text>
+  <text x="88" y="1205" font-size="8.5" font-weight="500" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">claim-segmented answer · bbox PDF highlights · token accounting</text>
+  <rect x="88" y="1216" width="128" height="21" rx="4" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="0.9" />
+  <text x="152" y="1230" font-size="8.5" font-weight="800" fill="#0284C7" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ CLIENT UI</text>
+
+  
+  <line x1="510" y1="1170" x2="510" y2="1240" stroke="#CBD5E1" stroke-width="1" />
+
+  
+  <circle cx="536" cy="1182" r="4.5" fill="#0F172A" />
+  <text x="550" y="1186" font-size="10.5" font-weight="800" fill="#0F172A">Cache Admission</text>
+  <text x="550" y="1205" font-size="8.5" font-weight="500" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">admit only ENTAILED-verified answers</text>
+  <rect x="550" y="1216" width="186" height="21" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="643" y="1230" font-size="8.5" font-weight="800" fill="#0F172A" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 05 — SEMANTIC CACHE</text>
+
+  
+  <line x1="940" y1="1170" x2="940" y2="1240" stroke="#CBD5E1" stroke-width="1" />
+
+  
+  <circle cx="966" cy="1182" r="4.5" fill="#4F46E5" />
+  <text x="980" y="1186" font-size="10.5" font-weight="800" fill="#0F172A">Sufficiency &amp; NLI Telemetry</text>
+  <text x="980" y="1205" font-size="8.5" font-weight="500" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">abstention rate · rung promotion · entailment pass · token usage</text>
+  <rect x="980" y="1216" width="176" height="21" rx="4" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9" />
+  <text x="1068" y="1230" font-size="8.5" font-weight="800" fill="#4F46E5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 08 — CONTROL LOOP</text>
+</svg>

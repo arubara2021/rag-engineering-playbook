@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1180" width="1440" height="1180" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+
+    
+    <linearGradient id="top-bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+
+    
+    <filter id="card-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05" />
+    </filter>
+
+    
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0284C7" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#4F46E5" />
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0D9488" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1440" height="1180" fill="#F8FAFC" />
+  <rect width="1440" height="1180" fill="url(#dot-grid)" />
+  <rect width="1440" height="5" fill="url(#top-bar-grad)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="24" width="1344" height="102" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="24" width="6" height="102" rx="3" fill="#0F172A" />
+
+  
+  <rect x="74" y="38" width="104" height="20" rx="4" fill="#0F172A" />
+  <circle cx="86" cy="48" r="3" fill="#38BDF8" />
+  <text x="96" y="51" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#FFFFFF" letter-spacing="1">STAGE 04 / 08</text>
+
+  <rect x="186" y="38" width="322" height="20" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="196" y="51" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" letter-spacing="1.2">TRACK: REPRESENTATION · COMPRESSION · TOPOLOGY</text>
+
+  
+  <text x="74" y="84" font-size="19.5" font-weight="800" fill="#0F172A" letter-spacing="0.2">04 — EMBEDDING REPRESENTATIONS, COMPRESSION &amp; HYBRID INDEXING</text>
+  <text x="74" y="108" font-size="11.5" font-weight="500" fill="#475569">Stage 4 of 8 · MRL + Binary Quantization + Rescoring &amp; Sharded Hybrid Topology · 1M Concurrent Tenants</text>
+
+  
+  <rect x="926" y="40" width="446" height="70" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="926" y="40" width="4" height="70" rx="2" fill="#0284C7" />
+  <rect x="944" y="51" width="76" height="18" rx="3" fill="#E0F2FE" />
+  <text x="982" y="63" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle" letter-spacing="1">UPSTREAM</text>
+  <text x="1030" y="63" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">STAGE 03 CANONICAL CHUNKS</text>
+  <text x="944" y="93" font-size="11" font-weight="700" fill="#0F172A">INPUT ← 03 — CHUNK <tspan font-weight="500" fill="#475569">(Unified ChunkUnit Stream + Canonical chunk_id)</tspan></text>
+
+  
+  <line x1="720" y1="126" x2="720" y2="146" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="148" width="1344" height="42" rx="8" fill="#0F172A" />
+  </g>
+  <circle cx="72" cy="169" r="5" fill="#38BDF8" />
+  <circle cx="72" cy="169" r="2" fill="#0F172A" />
+  <text x="88" y="173" font-size="10.5" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">BIFURCATION — SYNCHRONOUS SPLIT OF ChunkUnit STREAM</text>
+  <rect x="1014" y="158" width="358" height="22" rx="4" fill="#1E293B" stroke="#334155" stroke-width="1" />
+  <text x="1193" y="172" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#38BDF8" text-anchor="middle" letter-spacing="0.6">ATOMIC DUAL-WRITE LOCK · chunk_id PARITY ENFORCED</text>
+
+  
+  <line x1="480" y1="190" x2="480" y2="232" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+  <rect x="428" y="201" width="104" height="19" rx="4" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="0.9" />
+  <text x="480" y="214" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle" letter-spacing="0.8">LEFT PLANE</text>
+
+  <line x1="1162" y1="190" x2="1162" y2="232" stroke="#4F46E5" stroke-width="1.5" marker-end="url(#arr-indigo)" />
+  <rect x="1108" y="201" width="108" height="19" rx="4" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9" />
+  <text x="1162" y="214" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle" letter-spacing="0.8">RIGHT PLANE</text>
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="234" width="864" height="768" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="234" width="5" height="768" rx="2.5" fill="#0284C7" />
+
+  
+  <rect x="70" y="250" width="96" height="20" rx="4" fill="#E0F2FE" />
+  <text x="118" y="263" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle" letter-spacing="0.8">DENSE PLANE</text>
+  <text x="178" y="264" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.8">DENSE VECTOR ENGINE</text>
+  <text x="892" y="263" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">COMPONENTS 01 · 02 · 03</text>
+  <line x1="70" y1="278" x2="892" y2="278" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <text x="70" y="298" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="1">COMPONENT 01 — REPRESENTATION ROUTER</text>
+
+  <rect x="70" y="308" width="822" height="92" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+
+  
+  <rect x="84" y="320" width="376" height="68" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="84" y="320" width="3.5" height="68" rx="1.5" fill="#475569" />
+  <text x="98" y="338" font-size="9.5" font-weight="800" fill="#0F172A">DEFAULT PATH (~92% chunks)</text>
+  <text x="98" y="356" font-size="9" font-weight="500" fill="#475569">Single-Vector Pooled Embedding (float32[1024])</text>
+  <text x="98" y="375" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">Prose · Table Summaries</text>
+
+  
+  <rect x="472" y="320" width="406" height="68" rx="5" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.4" />
+  <rect x="472" y="320" width="4" height="68" rx="2" fill="#0284C7" />
+  <text x="486" y="338" font-size="9.5" font-weight="800" fill="#0284C7">RESERVED GATE (~8% high-density spans)</text>
+  <text x="486" y="356" font-size="9" font-weight="600" fill="#0F172A">Multi-Vector Late-Interaction</text>
+  <text x="486" y="375" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">ColBERTv2 · ColPali · MUVERA · financial tables · equations · schematics</text>
+
+  
+  <text x="70" y="424" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="1">COMPONENT 02 — 3-STAGE COMPRESSION &amp; RESCORE PIPELINE</text>
+
+  
+  <rect x="70" y="434" width="822" height="64" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="70" y="434" width="84" height="64" rx="6" fill="#0F172A" />
+  <text x="112" y="463" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">STAGE A</text>
+  <text x="112" y="479" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#38BDF8" text-anchor="middle">MRL</text>
+
+  <text x="168" y="454" font-size="10" font-weight="800" fill="#0F172A">MRL Truncation</text>
+  <text x="168" y="471" font-size="9" font-weight="500" fill="#475569">Slicing the leading prefix of an MRL-trained vector</text>
+  <text x="168" y="488" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">4× storage reduction · &lt;1% recall loss</text>
+
+  
+  <rect x="478" y="453" width="184" height="24" rx="4" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="570" y="468" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A" text-anchor="middle">1024d float32 (4,096 B)</text>
+  <line x1="668" y1="465" x2="696" y2="465" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+  <rect x="702" y="453" width="174" height="24" rx="4" fill="#0284C7" />
+  <text x="789" y="468" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#FFFFFF" text-anchor="middle">256d (1,024 B)</text>
+
+  
+  <rect x="70" y="506" width="822" height="64" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="70" y="506" width="84" height="64" rx="6" fill="#0F172A" />
+  <text x="112" y="535" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">STAGE B</text>
+  <text x="112" y="551" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#818CF8" text-anchor="middle">1-BIT BQ</text>
+
+  <text x="168" y="526" font-size="10" font-weight="800" fill="#0F172A">Binary Quantization (sign-bit)</text>
+  <text x="168" y="543" font-size="9" font-weight="500" fill="#475569">256d float32 → 256 bits · hardware POPCNT Hamming scan in RAM</text>
+  <text x="168" y="560" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5">Hot tier RAM · POPCNT accelerated</text>
+
+  <rect x="652" y="525" width="224" height="24" rx="4" fill="#4F46E5" />
+  <text x="764" y="540" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#FFFFFF" text-anchor="middle">32 B/vec (32× RAM ↓)</text>
+
+  
+  <line x1="70" y1="585" x2="386" y2="585" stroke="#0F172A" stroke-width="1.1" stroke-dasharray="3 3" />
+  <rect x="394" y="576" width="174" height="18" rx="4" fill="#0F172A" />
+  <text x="481" y="588" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#FFFFFF" text-anchor="middle">▲ RAM TIER · ▼ NVMe TIER</text>
+  <line x1="576" y1="585" x2="892" y2="585" stroke="#0F172A" stroke-width="1.1" stroke-dasharray="3 3" />
+
+  
+  <rect x="70" y="600" width="822" height="64" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.4" />
+  <rect x="70" y="600" width="84" height="64" rx="6" fill="#0284C7" />
+  <text x="112" y="629" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">STAGE C</text>
+  <text x="112" y="645" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#E0F2FE" text-anchor="middle">RESCORE</text>
+
+  <text x="168" y="620" font-size="10" font-weight="800" fill="#0284C7">Oversample &amp; NVMe Rescore</text>
+  <text x="168" y="637" font-size="9" font-weight="500" fill="#0F172A">Top k × 6 binary candidates → Int8 / FP16 / FP32 on NVMe/SSD</text>
+  <text x="168" y="654" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">&gt;97% uncompressed recall recovered</text>
+
+  <rect x="652" y="619" width="224" height="24" rx="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1" />
+  <text x="764" y="634" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle">Top k × 6 → Full Precision</text>
+
+  
+  <rect x="70" y="674" width="822" height="36" rx="5" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.1" />
+  <rect x="82" y="683" width="128" height="18" rx="3" fill="#0284C7" />
+  <text x="146" y="695" font-size="8.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">TENANT RAM SIZING</text>
+  <text x="224" y="696" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A">5 PDFs × 40p (~350 chunks) ≈ 11 KB binary RAM/tenant</text>
+  <text x="878" y="696" font-size="9" font-weight="800" fill="#0284C7" text-anchor="end">1M tenants ≈ 11.2 GB hot index</text>
+
+  
+  <text x="70" y="734" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="1">COMPONENT 03 — SHARDED INDEX FAMILY &amp; 3-REPLICA TOPOLOGY</text>
+
+  
+  <rect x="70" y="744" width="262" height="162" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="70" y="744" width="4.5" height="162" rx="2" fill="#0284C7" />
+  <text x="88" y="766" font-size="10" font-weight="800" fill="#0284C7">TIER 1 · HNSW</text>
+  <line x1="88" y1="775" x2="316" y2="775" stroke="#E2E8F0" stroke-width="1" />
+  <text x="88" y="795" font-size="9.5" font-weight="700" fill="#0F172A">Hot active tenants</text>
+  <text x="88" y="816" font-size="9" font-weight="500" fill="#475569">In-memory graph</text>
+  <rect x="88" y="828" width="124" height="20" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="150" y="841" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A" text-anchor="middle">M=16 · efC=200</text>
+  <text x="88" y="872" font-size="8.5" font-weight="700" fill="#0284C7">tenant_id pushed-down filter</text>
+
+  
+  <rect x="350" y="744" width="262" height="162" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="350" y="744" width="4.5" height="162" rx="2" fill="#4F46E5" />
+  <text x="368" y="766" font-size="10" font-weight="800" fill="#4F46E5">TIER 2 · IVF-PQ</text>
+  <line x1="368" y1="775" x2="596" y2="775" stroke="#E2E8F0" stroke-width="1" />
+  <text x="368" y="795" font-size="9.5" font-weight="700" fill="#0F172A">Warm medium corpora</text>
+  <text x="368" y="816" font-size="9" font-weight="500" fill="#475569">Centroid-partitioned</text>
+  <rect x="368" y="828" width="136" height="20" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="436" y="841" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A" text-anchor="middle">Compressed blocks</text>
+  <text x="368" y="872" font-size="8.5" font-weight="600" fill="#475569">10–50 ms latency</text>
+
+  
+  <rect x="630" y="744" width="262" height="162" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="630" y="744" width="4.5" height="162" rx="2" fill="#0D9488" />
+  <text x="648" y="766" font-size="10" font-weight="800" fill="#0F766E">TIER 3 · DISKANN</text>
+  <line x1="648" y1="775" x2="876" y2="775" stroke="#E2E8F0" stroke-width="1" />
+  <text x="648" y="795" font-size="9.5" font-weight="700" fill="#0F172A">Cold / archive enterprise</text>
+  <text x="648" y="816" font-size="9" font-weight="500" fill="#475569">Vamana graph on NVMe</text>
+  <rect x="648" y="828" width="158" height="20" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="727" y="841" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A" text-anchor="middle">Billion-scale per node</text>
+  <text x="648" y="872" font-size="8.5" font-weight="600" fill="#475569">Full-precision vectors on SSD</text>
+
+  
+  <rect x="70" y="918" width="822" height="68" rx="6" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.4" />
+  <text x="88" y="942" font-size="9.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">CLUSTER TOPOLOGY</text>
+  <text x="88" y="962" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">Consistent-hash by tenant_id · Shard 0 .. Shard N</text>
+
+  
+  <rect x="546" y="930" width="328" height="44" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <circle cx="576" cy="952" r="11" fill="#0F172A" />
+  <text x="576" y="955.5" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="800">P</text>
+  <line x1="587" y1="952" x2="607" y2="952" stroke="#0284C7" stroke-width="1.3" marker-end="url(#arr-sky)" />
+  <circle cx="622" cy="952" r="11" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2" />
+  <text x="622" y="955.5" font-size="9" fill="#0284C7" text-anchor="middle" font-weight="800">R</text>
+  <circle cx="654" cy="952" r="11" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2" />
+  <text x="654" y="955.5" font-size="9" fill="#0284C7" text-anchor="middle" font-weight="800">R</text>
+  <text x="680" y="956" font-size="9.5" font-weight="700" fill="#0F172A">× 3 replication</text>
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="932" y="234" width="460" height="768" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="932" y="234" width="5" height="768" rx="2.5" fill="#4F46E5" />
+
+  
+  <rect x="952" y="250" width="102" height="20" rx="4" fill="#EEF2FF" />
+  <text x="1003" y="263" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle" letter-spacing="0.8">SPARSE PLANE</text>
+  <text x="1064" y="264" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.6">SPARSE LEXICAL ENGINE</text>
+  <text x="1374" y="263" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">COMPONENT 04</text>
+  <line x1="952" y1="278" x2="1374" y2="278" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <text x="952" y="298" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="1">DUAL SPARSE PIPELINE</text>
+
+  
+  <rect x="952" y="308" width="422" height="94" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="952" y="308" width="3.5" height="94" rx="1.5" fill="#4F46E5" />
+  <text x="968" y="328" font-size="10" font-weight="800" fill="#0F172A">LEXICAL BM25</text>
+  <text x="968" y="347" font-size="9" font-weight="500" fill="#475569">Identifier-preserving tokenizer</text>
+  <rect x="968" y="356" width="194" height="20" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="1065" y="369" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F172A" text-anchor="middle">Section 4.2(b) · 0x8007</text>
+  <text x="968" y="391" font-size="9" font-weight="500" fill="#475569">Field boosting: headings · table summaries</text>
+
+  
+  <rect x="952" y="410" width="422" height="90" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="952" y="410" width="3.5" height="90" rx="1.5" fill="#7C3AED" />
+  <text x="968" y="430" font-size="10" font-weight="800" fill="#0F172A">LEARNED SPARSE SPLADE</text>
+  <text x="968" y="449" font-size="9" font-weight="500" fill="#475569">Neural term expansion</text>
+  <text x="968" y="467" font-size="9" font-weight="500" fill="#475569">FLOPS regularization bounds posting lists</text>
+  <text x="968" y="486" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">Vocabulary mismatch · paraphrases</text>
+
+  
+  <text x="952" y="522" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="1">INVERTED INDEX &amp; PARITY STORE</text>
+
+  <rect x="952" y="532" width="422" height="118" rx="6" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.4" />
+  <text x="968" y="554" font-size="9.5" font-weight="800" fill="#0F172A">TENANT-PARTITIONED BLOCK-MAX WAND</text>
+  <text x="968" y="573" font-size="9" font-weight="500" fill="#475569">tenant_id pushed into posting-list traversal</text>
+  <text x="968" y="590" font-size="9" font-weight="500" fill="#475569">Skipping posting lists that cannot contribute</text>
+  <line x1="968" y1="603" x2="1358" y2="603" stroke="#CBD5E1" stroke-width="1" />
+  <text x="968" y="621" font-size="9" font-weight="800" fill="#0284C7">METADATA / PARENT KV STORE</text>
+  <text x="968" y="638" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">parent_id · full_table · page_anchors · bbox_list</text>
+
+  
+  <rect x="952" y="662" width="422" height="94" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5" />
+  <rect x="968" y="674" width="20" height="20" rx="4" fill="#0284C7" />
+  
+  <path d="M975,682 V679.5 A3,3 0 0,1 981,679.5 V682" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" />
+  <rect x="973.5" y="682" width="9" height="7" rx="1.2" fill="#FFFFFF" />
+  <text x="996" y="688" font-size="10" font-weight="800" fill="#0284C7" letter-spacing="0.3">chunk_id PARITY LOCK</text>
+  <text x="968" y="709" font-size="9" font-weight="600" fill="#0F172A">Dense index and Sparse index share the same chunk_id</text>
+  <text x="968" y="726" font-size="9" font-weight="500" fill="#475569">Deterministic hash · idempotent re-ingestion</text>
+  <text x="968" y="744" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">Ghost chunks → rejected · reconciliation worker</text>
+
+  
+  <rect x="952" y="768" width="422" height="84" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4 3" />
+  <text x="968" y="789" font-size="9.5" font-weight="800" fill="#0F172A">VERSION STAMPS (for cache invalidation)</text>
+  <text x="968" y="811" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">doc_version · index_version · embedding_model_v</text>
+  <text x="968" y="833" font-size="9" font-weight="500" fill="#475569">Bound into atomic ReleaseManifest (step 08)</text>
+
+  
+  <rect x="952" y="864" width="422" height="122" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="968" y="885" font-size="9.5" font-weight="800" fill="#0F172A">RECALL &amp; STORAGE BUDGET</text>
+  <line x1="968" y1="894" x2="1358" y2="894" stroke="#E2E8F0" stroke-width="1" />
+  <text x="968" y="913" font-size="9" font-weight="500" fill="#475569">Dense: binary recall recovered via rescore gate</text>
+  <text x="968" y="931" font-size="9" font-weight="500" fill="#475569">Sparse: exact-match precision on identifiers</text>
+  <text x="968" y="949" font-size="9" font-weight="500" fill="#475569">Hybrid: complementary coverage</text>
+  <rect x="968" y="958" width="236" height="20" rx="4" fill="#CCFBF1" stroke="#99F6E4" stroke-width="0.9" />
+  <text x="1086" y="971" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F766E" text-anchor="middle">Target: recall@k retention ≥ 97%</text>
+
+  
+  <line x1="275" y1="1002" x2="275" y2="1034" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+  <line x1="720" y1="1002" x2="720" y2="1034" stroke="#0F172A" stroke-width="1.5" marker-end="url(#arr)" />
+  <line x1="1162" y1="1002" x2="1162" y2="1034" stroke="#4F46E5" stroke-width="1.5" marker-end="url(#arr-indigo)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="1036" width="1344" height="118" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.75" />
+  </g>
+  <rect x="48" y="1036" width="1344" height="26" rx="8" fill="#0F172A" />
+  <rect x="48" y="1054" width="1344" height="8" fill="#0F172A" />
+  <circle cx="68" cy="1049" r="3.5" fill="#38BDF8" />
+  <text x="80" y="1053" font-size="9.5" font-weight="800" fill="#FFFFFF" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" letter-spacing="1.5">OUTPUT BUS</text>
+  <text x="1372" y="1053" font-size="9" font-weight="600" fill="#94A3B8" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="end">STAGE 04 INDEX ENDPOINTS, VERSION STAMPS &amp; TELEMETRY</text>
+
+  
+  <circle cx="74" cy="1084" r="4.5" fill="#0284C7" />
+  <text x="88" y="1088" font-size="10.5" font-weight="800" fill="#0F172A">Sharded Dense + Sparse Query Endpoints</text>
+  <text x="88" y="1107" font-size="8.5" font-weight="500" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">tenant-filtered scan · replica read balancing</text>
+  <rect x="88" y="1118" width="194" height="21" rx="4" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="0.9" />
+  <text x="185" y="1132" font-size="8.5" font-weight="800" fill="#0284C7" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 06 — HYBRID RETRIEVAL</text>
+
+  
+  <line x1="510" y1="1072" x2="510" y2="1142" stroke="#CBD5E1" stroke-width="1" />
+
+  
+  <circle cx="536" cy="1084" r="4.5" fill="#0F172A" />
+  <text x="550" y="1088" font-size="10.5" font-weight="800" fill="#0F172A">doc_version + index_version Stamps</text>
+  <text x="550" y="1107" font-size="8.5" font-weight="500" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">Cache invalidation key dimension</text>
+  <rect x="550" y="1118" width="186" height="21" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9" />
+  <text x="643" y="1132" font-size="8.5" font-weight="800" fill="#0F172A" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 05 — SEMANTIC CACHE</text>
+
+  
+  <line x1="940" y1="1072" x2="940" y2="1142" stroke="#CBD5E1" stroke-width="1" />
+
+  
+  <circle cx="966" cy="1084" r="4.5" fill="#4F46E5" />
+  <text x="980" y="1088" font-size="10.5" font-weight="800" fill="#0F172A">Recall &amp; Shard Telemetry</text>
+  <text x="980" y="1107" font-size="8.5" font-weight="500" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">rescore recall retention · replication lag · shard health</text>
+  <rect x="980" y="1118" width="176" height="21" rx="4" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9" />
+  <text x="1068" y="1132" font-size="8.5" font-weight="800" fill="#4F46E5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 08 — CONTROL LOOP</text>
+</svg>

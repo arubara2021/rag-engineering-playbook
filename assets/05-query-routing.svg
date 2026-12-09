@@ -1,0 +1,302 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1190" width="1440" height="1190" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+
+    
+    <linearGradient id="top-bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+
+    
+    <filter id="card-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05" />
+    </filter>
+
+    
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0284C7" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#4F46E5" />
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0D9488" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1440" height="1190" fill="#F8FAFC" />
+  <rect width="1440" height="1190" fill="url(#dot-grid)" />
+  <rect width="1440" height="5" fill="url(#top-bar-grad)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="24" width="1344" height="102" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="24" width="6" height="102" rx="3" fill="#0F172A" />
+
+  
+  <rect x="74" y="38" width="104" height="20" rx="4" fill="#0F172A" />
+  <circle cx="86" cy="48" r="3" fill="#38BDF8" />
+  <text x="96" y="51" font-size="9" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#FFFFFF" letter-spacing="1">STAGE 05 / 08</text>
+
+  <rect x="186" y="38" width="244" height="20" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="196" y="51" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" letter-spacing="1.2">TRACK: CACHE · UNDERSTAND · ROUTE</text>
+
+  
+  <text x="74" y="84" font-size="19.5" font-weight="800" fill="#0F172A" letter-spacing="0.2">05 — SEMANTIC CACHING, QUERY UNDERSTANDING &amp; ADAPTIVE ROUTING</text>
+  <text x="74" y="108" font-size="11.5" font-weight="500" fill="#475569">Stage 5 of 8 · Serving Gateway, Collision-Guarded Cache &amp; Gated Execution · &lt;15ms Control Overhead</text>
+
+  
+  <rect x="930" y="48" width="442" height="54" rx="27" fill="#0F172A" />
+  <circle cx="956" cy="75" r="6" fill="#38BDF8" />
+  <circle cx="956" cy="75" r="2.5" fill="#0F172A" />
+  <text x="974" y="79" font-size="11.5" font-weight="700" fill="#FFFFFF">User Query + tenant_id + active doc_version</text>
+
+  
+  <line x1="720" y1="126" x2="720" y2="150" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="152" width="1344" height="238" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="152" width="5" height="238" rx="2.5" fill="#0284C7" />
+
+  
+  <rect x="72" y="168" width="98" height="20" rx="4" fill="#E0F2FE" />
+  <text x="121" y="181" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle" letter-spacing="0.8">COMPONENT 01</text>
+  <text x="182" y="182" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.8">SEMANTIC CACHE &amp; COLLISION GUARD</text>
+  <text x="1372" y="181" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">CHEAP EMBEDDING LOOKUP · NEVER AN LLM CALL · VERSION-KEYED</text>
+  <line x1="72" y1="196" x2="1372" y2="196" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="72" y="210" width="346" height="114" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="72" y="210" width="3.5" height="114" rx="1.5" fill="#0284C7" />
+  <text x="88" y="230" font-size="9.5" font-weight="800" fill="#0F172A" letter-spacing="0.3">COMPOSITE PARTITION LOOKUP</text>
+  <line x1="88" y1="239" x2="402" y2="239" stroke="#E2E8F0" stroke-width="1" />
+  <text x="88" y="261" font-size="9.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">tenant_id :: doc_version :: index_version</text>
+  <rect x="88" y="276" width="290" height="26" rx="4" fill="#F0F9FF" stroke="#0284C7" stroke-width="1" />
+  <text x="233" y="293" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle">256d MRL query embedding · &lt;5ms</text>
+
+  
+  <line x1="418" y1="267" x2="454" y2="267" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+  <polygon points="506,217 556,267 506,317 456,267" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.75" />
+  <text x="506" y="258" font-size="8.5" font-weight="800" fill="#0284C7" text-anchor="middle">HIT</text>
+  <text x="506" y="270" font-size="8.5" font-weight="800" fill="#0284C7" text-anchor="middle">GATE</text>
+  <text x="506" y="282" font-size="7.5" font-weight="700" fill="#0284C7" text-anchor="middle">DUAL</text>
+
+  
+  <line x1="556" y1="267" x2="582" y2="267" stroke="#0284C7" stroke-width="1.25" stroke-dasharray="3 2" />
+
+  
+  <rect x="584" y="220" width="352" height="104" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="600" y="240" font-size="9.5" font-weight="800" fill="#0F172A">DUAL-CONDITION HIT GATE</text>
+  <line x1="600" y1="248" x2="920" y2="248" stroke="#E2E8F0" stroke-width="1" />
+  <text x="600" y="266" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">1. cosine_similarity ≥ τ_cache (0.96)</text>
+  <text x="600" y="284" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">2. lexical_guard: clause_num · dates · entities · negation</text>
+  <text x="600" y="306" font-size="8.5" font-weight="500" fill="#475569">Blocks false-positive semantic collisions · opposite-action pairs</text>
+
+  
+  <path d="M 506 217 L 506 205 L 948 205 L 948 231 L 964 231" stroke="#0284C7" stroke-width="1.5" fill="none" marker-end="url(#arr-sky)" />
+  <rect x="966" y="210" width="406" height="44" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.4" />
+  <rect x="966" y="210" width="4" height="44" rx="2" fill="#0284C7" />
+  <text x="982" y="236" font-size="9.5" font-weight="800" fill="#0284C7">HIT → VerifiedResponse · &lt;10ms E2E · bypass retrieval &amp; LLM</text>
+
+  
+  <rect x="72" y="338" width="672" height="34" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="88" y="359" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">TTL/LRU eviction · Cache populated only after verified-citation pass in 07</text>
+
+  
+  <path d="M 506 317 L 506 329 L 764 329 L 764 412" stroke="#4F46E5" stroke-width="1.5" fill="none" marker-end="url(#arr-indigo)" />
+  <rect x="780" y="338" width="320" height="34" rx="5" fill="#F8FAFC" stroke="#64748B" stroke-width="1" stroke-dasharray="4 3" />
+  <text x="940" y="359" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">MISS → Explicit Miss Path → Component 02</text>
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="414" width="1344" height="232" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="414" width="5" height="232" rx="2.5" fill="#4F46E5" />
+
+  
+  <rect x="72" y="430" width="98" height="20" rx="4" fill="#EEF2FF" />
+  <text x="121" y="443" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle" letter-spacing="0.8">COMPONENT 02</text>
+  <text x="182" y="444" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.8">GATED QUERY UNDERSTANDING</text>
+  <text x="1372" y="443" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">CONDITIONAL BYPASS SWITCH · ZERO DRIFT ON SIMPLE QUERIES</text>
+  <line x1="72" y1="458" x2="1372" y2="458" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="72" y="472" width="310" height="156" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="72" y="472" width="3.5" height="156" rx="1.5" fill="#4F46E5" />
+  <text x="88" y="492" font-size="9.5" font-weight="800" fill="#0F172A">LIGHTWEIGHT GATE CLASSIFIER</text>
+  <text x="88" y="508" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7">&lt;3ms lexical + syntactic scan</text>
+  <line x1="88" y1="517" x2="366" y2="517" stroke="#E2E8F0" stroke-width="1" />
+  <text x="88" y="535" font-size="9" font-weight="500" fill="#475569">• Anaphora / pronoun detection</text>
+  <text x="88" y="553" font-size="9" font-weight="500" fill="#475569">• Multi-clause conjunctions</text>
+  <text x="88" y="571" font-size="9" font-weight="500" fill="#475569">• Ambiguity score</text>
+  <text x="88" y="589" font-size="9" font-weight="500" fill="#475569">• Vocabulary mismatch indicators</text>
+  <text x="88" y="607" font-size="9" font-weight="500" fill="#475569">• Conversational coreference state</text>
+
+  
+  <line x1="382" y1="550" x2="418" y2="550" stroke="#4F46E5" stroke-width="1.5" marker-end="url(#arr-indigo)" />
+
+  
+  <polygon points="472,506 524,550 472,594 420,550" fill="#EEF2FF" stroke="#0F172A" stroke-width="1.5" />
+  <text x="472" y="553" font-size="9" font-weight="800" fill="#0F172A" text-anchor="middle">COMPLEX?</text>
+
+  
+  <path d="M 472 506 L 472 492 L 566 492" stroke="#0284C7" stroke-width="1.5" fill="none" marker-end="url(#arr-sky)" />
+  <rect x="568" y="472" width="804" height="40" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.25" />
+  <rect x="568" y="472" width="4" height="40" rx="2" fill="#0284C7" />
+  <text x="586" y="496" font-size="9.5" font-weight="800" fill="#0284C7">DIRECT BYPASS (~65% queries)</text>
+  <text x="816" y="496" font-size="9.5" font-weight="500" fill="#0F172A">Original query passes untouched · 0ms transform · zero drift</text>
+
+  
+  <path d="M 524 550 L 546 550 L 546 576 L 566 576" stroke="#4F46E5" stroke-width="1.4" fill="none" marker-end="url(#arr-indigo)" />
+  <rect x="568" y="522" width="804" height="106" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="584" y="542" font-size="9.5" font-weight="800" fill="#0F172A">CONDITIONAL TRANSFORMATION BANK (~35% complex queries)</text>
+
+  
+  <rect x="584" y="554" width="248" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="708" y="572" font-size="9" font-weight="800" fill="#0F172A" text-anchor="middle">REWRITE</text>
+  <text x="708" y="588" font-size="8" font-weight="500" fill="#475569" text-anchor="middle">Coreference resolution · noise strip</text>
+  <text x="708" y="603" font-size="8" font-weight="600" fill="#4F46E5" text-anchor="middle">Domain identifiers preserved</text>
+
+  
+  <rect x="846" y="554" width="248" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="970" y="572" font-size="9" font-weight="800" fill="#0F172A" text-anchor="middle">EXPAND</text>
+  <text x="970" y="588" font-size="8" font-weight="500" fill="#475569" text-anchor="middle">Synonym/acronym · per-channel</text>
+  <text x="970" y="603" font-size="8" font-weight="600" fill="#4F46E5" text-anchor="middle">Isolated dense vs sparse</text>
+
+  
+  <rect x="1108" y="554" width="248" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="1232" y="572" font-size="9" font-weight="800" fill="#0F172A" text-anchor="middle">DECOMPOSE</text>
+  <text x="1232" y="588" font-size="8" font-weight="500" fill="#475569" text-anchor="middle">Bounded parallel sub-queries</text>
+  <text x="1232" y="603" font-size="8" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#4F46E5" text-anchor="middle">max_subqueries ≤ 3</text>
+
+  
+  <line x1="720" y1="646" x2="720" y2="668" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arr-teal)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="670" width="1344" height="346" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <rect x="48" y="670" width="5" height="346" rx="2.5" fill="#0D9488" />
+
+  
+  <rect x="72" y="686" width="98" height="20" rx="4" fill="#CCFBF1" />
+  <text x="121" y="699" font-size="8.5" font-weight="800" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0F766E" text-anchor="middle" letter-spacing="0.8">COMPONENT 03</text>
+  <text x="182" y="700" font-size="12" font-weight="800" fill="#0F172A" letter-spacing="0.8">ADAPTIVE ROUTER &amp; MISROUTE FALLBACK</text>
+  <text x="1372" y="699" font-size="9" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569" text-anchor="end">3-TIER COMPLEXITY MATRIX · EXPLICIT FALLBACK LOOP</text>
+  <line x1="72" y1="714" x2="1372" y2="714" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <rect x="72" y="728" width="186" height="270" rx="6" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5" />
+  <text x="165" y="754" font-size="10" font-weight="800" fill="#0F172A" text-anchor="middle">COMPLEXITY</text>
+  <text x="165" y="769" font-size="10" font-weight="800" fill="#0F172A" text-anchor="middle">CLASSIFIER</text>
+  <line x1="88" y1="782" x2="242" y2="782" stroke="#CBD5E1" stroke-width="1" />
+  <text x="165" y="808" font-size="9" font-weight="500" fill="#475569" text-anchor="middle">Query tokens</text>
+  <text x="165" y="830" font-size="9" font-weight="500" fill="#475569" text-anchor="middle">Intent signals</text>
+  <text x="165" y="852" font-size="9" font-weight="500" fill="#475569" text-anchor="middle">Historical pattern</text>
+  <rect x="105" y="878" width="120" height="22" rx="4" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="0.9" />
+  <text x="165" y="892" font-size="8.5" font-weight="700" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#0284C7" text-anchor="middle">~5ms inference</text>
+  <text x="165" y="926" font-size="8.5" font-weight="600" fill="#475569" text-anchor="middle">Tier assignment</text>
+
+  
+  <path d="M 258 780 L 285 780 L 285 769 L 310 769" stroke="#64748B" stroke-width="1.35" fill="none" marker-end="url(#arr)" />
+  <line x1="258" y1="863" x2="310" y2="863" stroke="#0F172A" stroke-width="1.4" marker-end="url(#arr)" />
+  <path d="M 258 946 L 285 946 L 285 957 L 310 957" stroke="#0284C7" stroke-width="1.4" fill="none" marker-end="url(#arr-sky)" />
+
+  
+  <rect x="312" y="728" width="376" height="82" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.1" />
+  <rect x="312" y="728" width="4.5" height="82" rx="2" fill="#64748B" />
+  <text x="330" y="748" font-size="9.5" font-weight="800" fill="#0F172A">TIER 0 — FACTOID / EXACT LOOKUP</text>
+  <text x="330" y="766" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">top_k = 5 · MMR λ = 0.85 · hops = 1</text>
+  <text x="330" y="782" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">sparse_boost=1.4 · SLM generator</text>
+  <text x="330" y="799" font-size="8" font-weight="700" fill="#0284C7">Optimized for speed · exact-match recall</text>
+
+  
+  <rect x="312" y="822" width="376" height="82" rx="6" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5" />
+  <rect x="312" y="822" width="4.5" height="82" rx="2" fill="#0F172A" />
+  <text x="330" y="842" font-size="9.5" font-weight="800" fill="#0F172A">TIER 1 — MULTI-SECTION SYNTHESIS</text>
+  <text x="330" y="860" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">top_k = 18 · MMR λ = 0.65 · hops = 1</text>
+  <text x="330" y="876" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">balanced_hybrid · workhorse model</text>
+  <text x="330" y="893" font-size="8" font-weight="700" fill="#0284C7">Default for standard synthesis queries</text>
+
+  
+  <rect x="312" y="916" width="376" height="82" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5" />
+  <rect x="312" y="916" width="4.5" height="82" rx="2" fill="#0284C7" />
+  <text x="330" y="936" font-size="9.5" font-weight="800" fill="#0284C7">TIER 2 — MULTI-HOP / TABLE / CROSS-DOC</text>
+  <text x="330" y="954" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">top_k = 40 · MMR λ = 0.45 · hops = 2–3</text>
+  <text x="330" y="970" font-size="8.5" font-weight="600" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">dense + table_boost · frontier reasoning</text>
+  <text x="330" y="987" font-size="8" font-weight="700" fill="#0284C7">Deep analytical · global synthesis</text>
+
+  
+  <line x1="738" y1="863" x2="713" y2="863" stroke="#4F46E5" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="713" y1="769" x2="713" y2="957" stroke="#4F46E5" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="713" y1="769" x2="690" y2="769" stroke="#4F46E5" stroke-width="1.4" marker-end="url(#arr-indigo)" />
+  <line x1="713" y1="863" x2="690" y2="863" stroke="#4F46E5" stroke-width="1.4" marker-end="url(#arr-indigo)" />
+  <line x1="713" y1="957" x2="690" y2="957" stroke="#4F46E5" stroke-width="1.4" marker-end="url(#arr-indigo)" />
+
+  
+  <rect x="738" y="728" width="634" height="270" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3" />
+  <text x="756" y="750" font-size="9.5" font-weight="800" fill="#475569" letter-spacing="0.4">WIRED MISROUTE FALLBACK LOOP</text>
+  <line x1="756" y1="760" x2="1354" y2="760" stroke="#E2E8F0" stroke-width="1" />
+
+  <text x="756" y="782" font-size="9" font-weight="600" fill="#0F172A">Signals from downstream stages trigger silent promotion</text>
+
+  
+  <rect x="756" y="798" width="296" height="58" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="904" y="822" font-size="8.5" font-weight="600" fill="#0F172A" text-anchor="middle">06 — Low top-1 reranker score /</text>
+  <text x="904" y="838" font-size="8.5" font-weight="600" fill="#0F172A" text-anchor="middle">flat distribution</text>
+
+  <rect x="756" y="868" width="296" height="52" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="904" y="898" font-size="8.5" font-weight="600" fill="#0F172A" text-anchor="middle">07 — Sufficient-context check failed</text>
+
+  
+  <rect x="1068" y="798" width="286" height="176" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <text x="1084" y="820" font-size="9" font-weight="800" fill="#0F172A">Promotion policy:</text>
+  <line x1="1084" y1="829" x2="1338" y2="829" stroke="#E2E8F0" stroke-width="1" />
+  <text x="1084" y="850" font-size="8.5" font-weight="500" fill="#475569">Tier 0 → Tier 1 (widen top_k, add reranker)</text>
+  <text x="1084" y="874" font-size="8.5" font-weight="500" fill="#475569">Tier 1 → Tier 2 (enable multi-hop)</text>
+  <text x="1084" y="898" font-size="8.5" font-weight="500" fill="#475569">Tier 2 → Full-document read (orchestrator)</text>
+  <rect x="1084" y="922" width="254" height="28" rx="4" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="0.9" />
+  <text x="1211" y="940" font-size="8.5" font-weight="800" fill="#0284C7" text-anchor="middle">Zero user-visible errors</text>
+
+  
+  <line x1="720" y1="1016" x2="720" y2="1044" stroke="#0284C7" stroke-width="1.5" marker-end="url(#arr-sky)" />
+
+  
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="1046" width="1344" height="114" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.75" />
+  </g>
+  <rect x="48" y="1046" width="1344" height="26" rx="8" fill="#0F172A" />
+  <rect x="48" y="1064" width="1344" height="8" fill="#0F172A" />
+  <circle cx="68" cy="1059" r="3.5" fill="#38BDF8" />
+  <text x="80" y="1063" font-size="9.5" font-weight="800" fill="#FFFFFF" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" letter-spacing="1.5">OUTPUT BUS</text>
+  <text x="1372" y="1063" font-size="9" font-weight="600" fill="#94A3B8" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="end">STAGE 05 EXECUTION PLAN &amp; DOWNSTREAM TARGETS</text>
+
+  
+  <circle cx="76" cy="1098" r="4.5" fill="#0284C7" />
+  <text x="90" y="1102" font-size="11.5" font-weight="800" fill="#0F172A">QueryExecutionPlan</text>
+  <text x="90" y="1126" font-size="9" font-weight="500" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" fill="#475569">sub_queries[] · tier · top_k · mmr_lambda · hop_count · channel_weights · fallback_policy</text>
+
+  
+  <line x1="1030" y1="1082" x2="1030" y2="1148" stroke="#CBD5E1" stroke-width="1" />
+
+  
+  <rect x="1054" y="1086" width="318" height="26" rx="5" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1" />
+  <text x="1213" y="1103" font-size="10" font-weight="800" fill="#0284C7" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 06 — HYBRID RETRIEVAL</text>
+
+  <rect x="1054" y="1120" width="318" height="26" rx="5" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+  <text x="1213" y="1137" font-size="10" font-weight="800" fill="#4F46E5" font-family="&#39;JetBrains Mono&#39;, &#39;SF Mono&#39;, monospace" text-anchor="middle">→ 07 — GENERATION</text>
+</svg>
