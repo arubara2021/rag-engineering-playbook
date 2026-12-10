@@ -1,0 +1,408 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1790" width="1320" height="1790" font-family="Inter, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.75" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+
+    
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.04" />
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#0F172A" flood-opacity="0.03" />
+    </filter>
+
+    <filter id="hubShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.06" />
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.04" />
+    </filter>
+
+    
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B" />
+    </marker>
+
+    <marker id="arrowFeedback" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1320" height="1790" fill="#F8FAFC" />
+  <rect width="1320" height="1790" fill="url(#dotGrid)" />
+
+  
+  <rect x="92" y="40" width="4" height="44" rx="2" fill="#0F172A" />
+  <text x="108" y="59" font-size="22" font-weight="700" letter-spacing="2.8" fill="#0F172A">RAG ARCHITECTURE</text>
+  <text x="108" y="81" font-size="12" font-weight="400" letter-spacing="0.2" fill="#475569">
+    5 PDFs × 40 pages · single user, designed for 1M concurrent · ingestion → serving → control
+  </text>
+  <line x1="92" y1="104" x2="1228" y2="104" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <path d="M 1244 124 H 1252 V 804 H 1244" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+  <text transform="rotate(-90 1270 464)" x="1270" y="464" font-size="10" font-weight="600" letter-spacing="2.4" fill="#64748B" text-anchor="middle">INGESTION</text>
+
+  
+  <rect x="92" y="121" width="104" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="144" y="135.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">00 — INTAKE</text>
+  <line x1="204" y1="132" x2="1228" y2="132" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <g filter="url(#hubShadow)">
+    <rect x="470" y="152" width="380" height="44" rx="22" fill="#0F172A" />
+    <circle cx="534" cy="174" r="3" fill="#94A3B8" />
+    <text x="668" y="178.5" font-size="12.5" font-weight="500" letter-spacing="0.2" fill="#FFFFFF" text-anchor="middle">Upload · 5 PDFs × 40 pages</text>
+  </g>
+
+  
+  <rect x="92" y="211" width="100" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="142" y="225.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">01 — PARSE</text>
+  <line x1="200" y1="222" x2="652" y2="222" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="668" y1="222" x2="1228" y2="222" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <line x1="660" y1="196" x2="660" y2="244" stroke="#94A3B8" stroke-width="1.25" />
+  <line x1="273" y1="244" x2="1047" y2="244" stroke="#94A3B8" stroke-width="1.25" />
+  <circle cx="660" cy="244" r="2.5" fill="#64748B" />
+  <line x1="273" y1="244" x2="273" y2="260" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="660" y1="244" x2="660" y2="260" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="1047" y1="244" x2="1047" y2="260" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="262" width="362" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="92" y="276" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="112" y="290" font-size="13.5" font-weight="600" fill="#0F172A">Document Intent</text>
+    <text x="112" y="313" font-size="11" fill="#475569">metadata · first page · classified once</text>
+    <text x="112" y="331" font-size="11" fill="#475569">sets the downstream chunking strategy</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="479" y="262" width="362" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="479" y="276" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="499" y="290" font-size="13.5" font-weight="600" fill="#0F172A">Page Modality Routing</text>
+    <text x="499" y="313" font-size="11" fill="#475569">text-native / scanned / table / image</text>
+    <text x="499" y="331" font-size="11" fill="#475569">escalate to OCR or VLM only when needed</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="866" y="262" width="362" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="866" y="276" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="886" y="290" font-size="13.5" font-weight="600" fill="#0F172A">Structure Reconstruction</text>
+    <text x="886" y="313" font-size="11" fill="#475569">heading tree · page anchors · reading order</text>
+    <text x="886" y="331" font-size="11" fill="#475569">table blocks kept intact, not flattened</text>
+  </g>
+
+  
+  <rect x="92" y="367" width="148" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="166" y="381.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">02 — TRIAGE CLEAN</text>
+  <line x1="248" y1="378" x2="265" y2="378" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="281" y1="378" x2="652" y2="378" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="668" y1="378" x2="1039" y2="378" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="1055" y1="378" x2="1228" y2="378" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <line x1="273" y1="350" x2="273" y2="402" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="660" y1="350" x2="660" y2="402" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="1047" y1="350" x2="1047" y2="402" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="404" width="362" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="92" y="418" width="3" height="22" rx="1.5" fill="#64748B" />
+    <text x="112" y="432" font-size="13.5" font-weight="600" fill="#0F172A">Detect</text>
+    <text x="112" y="455" font-size="11" fill="#475569">cross-page line frequency → footers</text>
+    <text x="112" y="473" font-size="11" fill="#475569">char density · SimHash → ASCII art</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="479" y="404" width="362" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="479" y="418" width="3" height="22" rx="1.5" fill="#64748B" />
+    <text x="499" y="432" font-size="13.5" font-weight="600" fill="#0F172A">Route</text>
+    <text x="499" y="455" font-size="11" fill="#475569">rules → statistics → LLM (last resort)</text>
+    <text x="499" y="473" font-size="11" fill="#475569">clean text bypasses untouched</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="866" y="404" width="362" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="866" y="418" width="3" height="22" rx="1.5" fill="#64748B" />
+    <text x="886" y="432" font-size="13.5" font-weight="600" fill="#0F172A">Audit</text>
+    <text x="886" y="455" font-size="11" fill="#475569">every removal logged with reason</text>
+    <text x="886" y="473" font-size="11" fill="#475569">silent drops are undebuggable</text>
+  </g>
+
+  
+  <rect x="92" y="509" width="106" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="145" y="523.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">03 — CHUNK</text>
+  <line x1="206" y1="520" x2="265" y2="520" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="281" y1="520" x2="652" y2="520" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="668" y1="520" x2="1039" y2="520" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="1055" y1="520" x2="1228" y2="520" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <line x1="273" y1="492" x2="273" y2="536" stroke="#94A3B8" stroke-width="1.25" />
+  <line x1="660" y1="492" x2="660" y2="546" stroke="#94A3B8" stroke-width="1.25" />
+  <line x1="1047" y1="492" x2="1047" y2="536" stroke="#94A3B8" stroke-width="1.25" />
+  <line x1="273" y1="536" x2="1047" y2="536" stroke="#94A3B8" stroke-width="1.25" />
+  <circle cx="660" cy="536" r="2.5" fill="#64748B" />
+  <line x1="225" y1="546" x2="1095" y2="546" stroke="#94A3B8" stroke-width="1.25" />
+  <circle cx="660" cy="546" r="2.5" fill="#64748B" />
+  <line x1="225" y1="546" x2="225" y2="562" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="515" y1="546" x2="515" y2="562" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="805" y1="546" x2="805" y2="562" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="1095" y1="546" x2="1095" y2="562" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="564" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="92" y="578" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="112" y="592" font-size="13.5" font-weight="600" fill="#0F172A">Boundary</text>
+    <text x="112" y="615" font-size="11" fill="#475569">structure first,</text>
+    <text x="112" y="633" font-size="11" fill="#475569">semantics as fallback</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="382" y="564" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="382" y="578" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="402" y="592" font-size="13.5" font-weight="600" fill="#0F172A">Parent–Child</text>
+    <text x="402" y="615" font-size="11" fill="#475569">child indexed (~300t)</text>
+    <text x="402" y="633" font-size="11" fill="#475569">parent returned (~1500t)</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="672" y="564" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="672" y="578" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="692" y="592" font-size="13.5" font-weight="600" fill="#0F172A">Table Path</text>
+    <text x="692" y="615" font-size="11" fill="#475569">summary is searchable</text>
+    <text x="692" y="633" font-size="11" fill="#475569">full table is returned</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="962" y="564" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="962" y="578" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="982" y="592" font-size="13.5" font-weight="600" fill="#0F172A">Late Chunking</text>
+    <text x="982" y="615" font-size="11" fill="#475569">pool over spans, not</text>
+    <text x="982" y="633" font-size="11" fill="#475569">per-chunk in isolation</text>
+  </g>
+
+  
+  <rect x="92" y="671" width="154" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="169" y="685.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">04 — EMBED &amp; INDEX</text>
+  <line x1="254" y1="682" x2="507" y2="682" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="523" y1="682" x2="797" y2="682" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="813" y1="682" x2="1087" y2="682" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="1103" y1="682" x2="1228" y2="682" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <line x1="225" y1="654" x2="225" y2="706" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="515" y1="654" x2="515" y2="706" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="805" y1="654" x2="805" y2="706" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="1095" y1="654" x2="1095" y2="706" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="708" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="92" y="722" width="3" height="22" rx="1.5" fill="#0F172A" />
+    <text x="112" y="736" font-size="13.5" font-weight="600" fill="#0F172A">Representation</text>
+    <text x="112" y="759" font-size="11" fill="#475569">single-vector default</text>
+    <text x="112" y="777" font-size="11" fill="#475569">multi-vector reserved</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="382" y="708" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="382" y="722" width="3" height="22" rx="1.5" fill="#0F172A" />
+    <text x="402" y="736" font-size="13.5" font-weight="600" fill="#0F172A">Compression Tier</text>
+    <text x="402" y="759" font-size="11" fill="#475569">MRL → binary → rescore</text>
+    <text x="402" y="777" font-size="11" fill="#475569">decides RAM per tenant</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="672" y="708" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="672" y="722" width="3" height="22" rx="1.5" fill="#0F172A" />
+    <text x="692" y="736" font-size="13.5" font-weight="600" fill="#0F172A">Index Family</text>
+    <text x="692" y="759" font-size="11" fill="#475569">HNSW · IVF-PQ · DiskANN</text>
+    <text x="692" y="777" font-size="11" fill="#475569">sharded, 3 replicas</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="962" y="708" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="962" y="722" width="3" height="22" rx="1.5" fill="#0F172A" />
+    <text x="982" y="736" font-size="13.5" font-weight="600" fill="#0F172A">Sparse Path</text>
+    <text x="982" y="759" font-size="11" fill="#475569">BM25 / SPLADE</text>
+    <text x="982" y="777" font-size="11" fill="#475569">shares chunk IDs</text>
+  </g>
+
+  
+  <line x1="92" y1="830" x2="1228" y2="830" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2 3" />
+
+  
+  <path d="M 1244 856 H 1252 V 1560 H 1244" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+  <text transform="rotate(-90 1270 1208)" x="1270" y="1208" font-size="10" font-weight="600" letter-spacing="2.4" fill="#64748B" text-anchor="middle">SERVING</text>
+
+  
+  <rect x="92" y="855" width="244" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="214" y="869.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">05 — CACHE · UNDERSTAND · ROUTE</text>
+  <line x1="344" y1="866" x2="1228" y2="866" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <g filter="url(#hubShadow)">
+    <rect x="470" y="886" width="380" height="44" rx="22" fill="#0F172A" />
+    <circle cx="596" cy="908" r="3" fill="#94A3B8" />
+    <text x="666" y="912.5" font-size="12.5" font-weight="500" letter-spacing="0.2" fill="#FFFFFF" text-anchor="middle">User Query</text>
+  </g>
+
+  <line x1="660" y1="930" x2="660" y2="952" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#hubShadow)">
+    <rect x="400" y="954" width="520" height="76" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <rect x="400" y="968" width="3.5" height="48" rx="1.75" fill="#0F172A" />
+    <text x="660" y="982" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="middle">Semantic Cache</text>
+    <text x="660" y="1003" font-size="11" fill="#475569" text-anchor="middle">cheap embedding lookup only — never an LLM call</text>
+    <text x="660" y="1020" font-size="11" fill="#475569" text-anchor="middle">key includes document version · miss path explicit</text>
+  </g>
+
+  
+  <line x1="660" y1="1030" x2="660" y2="1047" stroke="#94A3B8" stroke-width="1.25" />
+  <line x1="370" y1="1047" x2="950" y2="1047" stroke="#94A3B8" stroke-width="1.25" />
+  <circle cx="660" cy="1047" r="2.5" fill="#64748B" />
+  <line x1="370" y1="1047" x2="370" y2="1064" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="950" y1="1047" x2="950" y2="1064" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="1066" width="556" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="92" y="1080" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="112" y="1094" font-size="13.5" font-weight="600" fill="#0F172A">Query Understanding</text>
+    <text x="112" y="1117" font-size="11" fill="#475569">rewrite · expand · decompose</text>
+    <text x="112" y="1135" font-size="11" fill="#475569">conditional — gated, never applied to every query</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="672" y="1066" width="556" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="672" y="1080" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="692" y="1094" font-size="13.5" font-weight="600" fill="#0F172A">Adaptive Router</text>
+    <text x="692" y="1117" font-size="11" fill="#475569">complexity tier → top-k · MMR · hop count</text>
+    <text x="692" y="1135" font-size="11" fill="#475569">has a misroute fallback, not only a happy path</text>
+  </g>
+
+  
+  <rect x="92" y="1171" width="178" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="181" y="1185.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">06 — HYBRID RETRIEVAL</text>
+  <line x1="278" y1="1182" x2="362" y2="1182" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="378" y1="1182" x2="942" y2="1182" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="958" y1="1182" x2="1228" y2="1182" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <line x1="370" y1="1154" x2="370" y2="1206" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+  <line x1="950" y1="1154" x2="950" y2="1206" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="1208" width="556" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="92" y="1222" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="112" y="1236" font-size="13.5" font-weight="600" fill="#0F172A">Dense Retrieval</text>
+    <text x="112" y="1259" font-size="11" fill="#475569">sharded ANN · top-k per shard</text>
+    <text x="112" y="1277" font-size="11" fill="#475569">coordinator merges by score · tenant filter pushed down</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="672" y="1208" width="556" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="672" y="1222" width="3" height="22" rx="1.5" fill="#334155" />
+    <text x="692" y="1236" font-size="13.5" font-weight="600" fill="#0F172A">Sparse Retrieval</text>
+    <text x="692" y="1259" font-size="11" fill="#475569">lexical / learned sparse</text>
+    <text x="692" y="1277" font-size="11" fill="#475569">catches exact codes, clause numbers, rare strings</text>
+  </g>
+
+  
+  <line x1="370" y1="1296" x2="370" y2="1314" stroke="#94A3B8" stroke-width="1.25" />
+  <line x1="950" y1="1296" x2="950" y2="1314" stroke="#94A3B8" stroke-width="1.25" />
+  <line x1="370" y1="1314" x2="950" y2="1314" stroke="#94A3B8" stroke-width="1.25" />
+  <circle cx="660" cy="1314" r="2.5" fill="#64748B" />
+  <line x1="660" y1="1314" x2="660" y2="1330" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#hubShadow)">
+    <rect x="440" y="1332" width="440" height="62" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <rect x="440" y="1344" width="3.5" height="38" rx="1.75" fill="#334155" />
+    <text x="660" y="1358" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="middle">RRF Fusion → Cross-Encoder Rerank</text>
+    <text x="660" y="1378" font-size="11" fill="#475569" text-anchor="middle">fusion is measured per query, not assumed</text>
+  </g>
+
+  
+  <rect x="92" y="1411" width="142" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="163" y="1425.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">07 — GENERATION</text>
+  <line x1="242" y1="1422" x2="652" y2="1422" stroke="#E2E8F0" stroke-width="1" />
+  <line x1="668" y1="1422" x2="1228" y2="1422" stroke="#E2E8F0" stroke-width="1" />
+
+  <line x1="660" y1="1394" x2="660" y2="1446" stroke="#94A3B8" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  
+  <g filter="url(#hubShadow)">
+    <rect x="290" y="1448" width="740" height="106" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <rect x="290" y="1464" width="3.5" height="74" rx="1.75" fill="#0F172A" />
+    <text x="660" y="1477" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="middle">Orchestrator + Escalation Ladder</text>
+    <text x="660" y="1500" font-size="11" fill="#475569" text-anchor="middle">sufficient-context check → low-cost retrieval → full-document read → extra hop</text>
+    <text x="660" y="1518" font-size="11" fill="#475569" text-anchor="middle">every claim carries a verified citation — attached is not the same as verified</text>
+    <text x="660" y="1536" font-size="11" fill="#475569" text-anchor="middle">token budget per request and per tenant · model tier chosen, not fixed</text>
+  </g>
+
+  
+  <line x1="92" y1="1584" x2="1228" y2="1584" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2 3" />
+
+  
+  <path d="M 1244 1606 H 1252 V 1742 H 1244" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+  <text transform="rotate(-90 1270 1674)" x="1270" y="1674" font-size="10" font-weight="600" letter-spacing="2.4" fill="#64748B" text-anchor="middle">CONTROL</text>
+
+  
+  <rect x="92" y="1605" width="160" height="22" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="172" y="1619.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#334155" text-anchor="middle">08 — CONTROL LOOP</text>
+  <line x1="260" y1="1616" x2="1228" y2="1616" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="1642" width="211.2" height="94" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="92" y="1656" width="3" height="22" rx="1.5" fill="#475569" />
+    <text x="110" y="1670" font-size="13.5" font-weight="600" fill="#0F172A">Attribution</text>
+    <text x="110" y="1693" font-size="11" fill="#475569">every failure is</text>
+    <text x="110" y="1711" font-size="11" fill="#475569">traced to a stage</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="323.2" y="1642" width="211.2" height="94" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="323.2" y="1656" width="3" height="22" rx="1.5" fill="#475569" />
+    <text x="341.2" y="1670" font-size="13.5" font-weight="600" fill="#0F172A">Silent Gates</text>
+    <text x="341.2" y="1693" font-size="11" fill="#475569">retrieval · context ·</text>
+    <text x="341.2" y="1711" font-size="11" fill="#475569">citation checks</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="554.4" y="1642" width="211.2" height="94" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="554.4" y="1656" width="3" height="22" rx="1.5" fill="#475569" />
+    <text x="572.4" y="1670" font-size="13.5" font-weight="600" fill="#0F172A">Versioned Rollout</text>
+    <text x="572.4" y="1693" font-size="11" fill="#475569">index · model · prompt</text>
+    <text x="572.4" y="1711" font-size="11" fill="#475569">rollback trigger wired</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="785.6" y="1642" width="211.2" height="94" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="785.6" y="1656" width="3" height="22" rx="1.5" fill="#475569" />
+    <text x="803.6" y="1670" font-size="13.5" font-weight="600" fill="#0F172A">Feedback</text>
+    <text x="803.6" y="1693" font-size="11" fill="#475569">correction lag</text>
+    <text x="803.6" y="1711" font-size="11" fill="#475569">is measured</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="1016.8" y="1642" width="211.2" height="94" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="1016.8" y="1656" width="3" height="22" rx="1.5" fill="#475569" />
+    <text x="1034.8" y="1670" font-size="13.5" font-weight="600" fill="#0F172A">Golden Set</text>
+    <text x="1034.8" y="1693" font-size="11" fill="#475569">recall drop &gt; 5%</text>
+    <text x="1034.8" y="1711" font-size="11" fill="#475569">fails the release</text>
+  </g>
+
+  
+  <path d="M 92 1689 H 50 Q 42 1689 42 1681 V 761 Q 42 753 50 753 H 84" fill="none" stroke="#64748B" stroke-width="1.35" stroke-dasharray="5 4" marker-end="url(#arrowFeedback)" />
+
+  <rect x="30" y="1076" width="24" height="290" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text transform="rotate(-90 42 1221)" x="42" y="1221" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#475569" text-anchor="middle">RETUNE CHUNKING · EMBEDDING · INDEX</text>
+</svg>

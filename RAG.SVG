@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080">
+  <defs>
+    <style>
+      .bg { fill: #0b0f19; }
+      .swimlane { fill: #111827; stroke: #1f2937; stroke-width: 1.5; rx: 12; }
+      .card { fill: #161f33; stroke: #2d3b55; stroke-width: 1.5; rx: 8; }
+      .card-ingest { fill: #132238; stroke: #2563eb; stroke-width: 1.5; rx: 8; }
+      .card-store { fill: #171d36; stroke: #7c3aed; stroke-width: 1.5; rx: 6; }
+      .card-online { fill: #122631; stroke: #0891b2; stroke-width: 1.5; rx: 8; }
+      .card-agent { fill: #231934; stroke: #9333ea; stroke-width: 1.5; rx: 8; }
+      .card-guard { fill: #132a24; stroke: #059669; stroke-width: 1.5; rx: 8; }
+      .card-eval { fill: #1c1f2e; stroke: #4b5563; stroke-width: 1.5; rx: 8; }
+      .title { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #f9fafb; letter-spacing: 0.5px; }
+      .subtitle { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #9ca3af; }
+      .lane-title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 1px; }
+      .box-title { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #f3f4f6; }
+      .box-text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #cbd5e1; }
+      .mono-badge { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #93c5fd; }
+      .arrow { stroke: #64748b; stroke-width: 2; fill: none; }
+      .arrow-blue { stroke: #3b82f6; stroke-width: 2; fill: none; }
+      .arrow-cyan { stroke: #06b6d4; stroke-width: 2; fill: none; }
+      .arrow-purple { stroke: #a855f7; stroke-width: 2; fill: none; }
+      .arrow-green { stroke: #10b981; stroke-width: 2; fill: none; }
+      .arrow-dashed { stroke: #a855f7; stroke-width: 1.8; stroke-dasharray: 5,4; fill: none; }
+      .arrow-cache { stroke: #10b981; stroke-width: 1.8; stroke-dasharray: 4,3; fill: none; }
+    </style>
+
+    <marker id="m-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b82f6" />
+    </marker>
+    <marker id="m-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#06b6d4" />
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7" />
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1600" height="1080" class="bg" />
+
+  
+  <rect x="30" y="20" width="1540" height="68" rx="10" fill="#111827" stroke="#1f2937" stroke-width="1.5" />
+  <text x="52" y="48" class="title">2026 PRODUCTION RAG ARCHITECTURE (DECEMBER 2026 STANDARD)</text>
+  <text x="52" y="71" class="subtitle">Decoupled CDC Ingestion  •  VLM Parsing &amp; Contextual Retrieval  •  Tri-Modal Indexing (Dense + BM25 + GraphRAG)  •  Adaptive Agentic Routing  •  RRF + Cross-Encoder  •  Faithfulness Gate</text>
+  <rect x="1355" y="34" width="195" height="38" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="1452" y="57" text-anchor="middle" class="mono-badge" style="fill:#38bdf8; font-weight:700;">SLO: P95 &lt; 1.2s | Faithfulness &gt; 0.90</text>
+
+  
+  
+  
+  <rect x="30" y="104" width="1540" height="240" class="swimlane" />
+  <text x="50" y="128" class="lane-title" style="fill:#60a5fa;">1. ASYNC INGESTION &amp; TRI-MODAL INDEXING PIPELINE (EVENT-DRIVEN CDC — DECOUPLED FROM ONLINE TRAFFIC)</text>
+
+  
+  <rect x="50" y="144" width="230" height="180" class="card-ingest" />
+  <text x="66" y="168" class="box-title">1. Sources &amp; CDC Sync</text>
+  <line x1="66" y1="177" x2="264" y2="177" stroke="#1e3a8a" stroke-width="1" />
+  <text x="66" y="198" class="box-text">• Docs, DBs, APIs, Confluence</text>
+  <text x="66" y="220" class="box-text">• Kafka / Webhook Real-Time CDC</text>
+  <text x="66" y="242" class="box-text">• RBAC / ACL Metadata Tagging</text>
+  <text x="66" y="264" class="box-text">• SHA-256 Dedup &amp; Tombstones</text>
+  <text x="66" y="306" class="mono-badge">Freshness SLO: &lt; 60s lag</text>
+
+  <line x1="280" y1="234" x2="313" y2="234" class="arrow-blue" marker-end="url(#m-blue)" />
+
+  
+  <rect x="315" y="144" width="240" height="180" class="card-ingest" />
+  <text x="331" y="168" class="box-title">2. VLM Parse &amp; PII Redact</text>
+  <line x1="331" y1="177" x2="539" y2="177" stroke="#1e3a8a" stroke-width="1" />
+  <text x="331" y="198" class="box-text">• Vision-Language Layout Parser</text>
+  <text x="331" y="220" class="box-text">• Complex Tables, Charts &amp; OCR</text>
+  <text x="331" y="242" class="box-text">• Presidio / NER PII Sanitization</text>
+  <text x="331" y="264" class="box-text">• Clean Markdown / AST Output</text>
+  <text x="331" y="306" class="mono-badge">Zero raw-PDF text corruption</text>
+
+  <line x1="555" y1="234" x2="588" y2="234" class="arrow-blue" marker-end="url(#m-blue)" />
+
+  
+  <rect x="590" y="144" width="245" height="180" class="card-ingest" />
+  <text x="606" y="168" class="box-title">3. Parent-Child Chunking</text>
+  <line x1="606" y1="177" x2="819" y2="177" stroke="#1e3a8a" stroke-width="1" />
+  <text x="606" y="198" class="box-text">• Semantic Boundary Detection</text>
+  <text x="606" y="220" class="box-text">• Section &amp; Header Preservation</text>
+  <text x="606" y="242" class="box-text">• Child: 256-512 tok (Retrieval)</text>
+  <text x="606" y="264" class="box-text">• Parent: 2048 tok (LLM Context)</text>
+  <text x="606" y="306" class="mono-badge">DocStore Parent ID Mapping</text>
+
+  <line x1="835" y1="234" x2="868" y2="234" class="arrow-blue" marker-end="url(#m-blue)" />
+
+  
+  <rect x="870" y="144" width="255" height="180" class="card-ingest" />
+  <text x="886" y="168" class="box-title">4. Contextual Enrichment</text>
+  <line x1="886" y1="177" x2="1109" y2="177" stroke="#1e3a8a" stroke-width="1" />
+  <text x="886" y="198" class="box-text">• Prepend Doc-Level Context Note</text>
+  <text x="886" y="220" class="box-text">• Entity &amp; Relation Extraction</text>
+  <text x="886" y="242" class="box-text">• Dense + Sparse Dual Encoding</text>
+  <text x="886" y="264" class="box-text">• Graph Community Summarization</text>
+  <text x="886" y="306" class="mono-badge">-67% Retrieval Failure Rate</text>
+
+  
+  <path d="M 1125 180 L 1150 180 L 1150 168 L 1173 168" class="arrow-purple" marker-end="url(#m-purple)" />
+  <line x1="1125" y1="234" x2="1173" y2="234" class="arrow-purple" marker-end="url(#m-purple)" />
+  <path d="M 1125 288 L 1150 288 L 1150 300 L 1173 300" class="arrow-purple" marker-end="url(#m-purple)" />
+
+  
+  <rect x="1175" y="142" width="375" height="54" class="card-store" />
+  <text x="1191" y="164" class="box-title" style="fill:#c4b5fd;">Dense Vector DB (HNSW + Scalar Quantization)</text>
+  <text x="1191" y="183" class="box-text">Qdrant / Milvus / pgvector  •  Voyage-4-Large / BGE-M3</text>
+
+  <rect x="1175" y="207" width="375" height="54" class="card-store" />
+  <text x="1191" y="229" class="box-title" style="fill:#c4b5fd;">Sparse Lexical Index (Exact &amp; Learned Sparse)</text>
+  <text x="1191" y="248" class="box-text">Tantivy / Elasticsearch  •  BM25 + SPLADE</text>
+
+  <rect x="1175" y="272" width="375" height="54" class="card-store" />
+  <text x="1191" y="294" class="box-title" style="fill:#c4b5fd;">Knowledge Graph Store (GraphRAG)</text>
+  <text x="1191" y="313" class="box-text">Neo4j  •  Entities, Multi-Hop Edges &amp; Community Summaries</text>
+
+  
+  
+  
+  <rect x="30" y="362" width="1540" height="504" class="swimlane" />
+  <text x="50" y="386" class="lane-title" style="fill:#22d3ee;">2. ONLINE LOW-LATENCY QUERY, ADAPTIVE ROUTING &amp; GROUNDED GENERATION PIPELINE</text>
+
+  
+  <path d="M 1362 326 L 1362 352 L 1045 352 L 1045 412" class="arrow-purple" marker-end="url(#m-purple)" />
+  <text x="1203" y="347" text-anchor="middle" class="mono-badge" style="fill:#c4b5fd;">Sub-100ms Parallel Tri-Modal Read</text>
+
+  
+  
+  <rect x="50" y="414" width="210" height="145" class="card-guard" />
+  <text x="66" y="438" class="box-title">1. Query &amp; Input Guard</text>
+  <line x1="66" y1="447" x2="244" y2="447" stroke="#065f46" stroke-width="1" />
+  <text x="66" y="468" class="box-text">• Query + Session Memory</text>
+  <text x="66" y="490" class="box-text">• JWT / Tenant ACL Claims</text>
+  <text x="66" y="512" class="box-text">• Prompt Injection Classifier</text>
+  <text x="66" y="534" class="box-text">• Input PII Redaction</text>
+
+  <line x1="260" y1="486" x2="298" y2="486" class="arrow-cyan" marker-end="url(#m-cyan)" />
+
+  
+  <rect x="300" y="414" width="230" height="145" class="card-online" />
+  <text x="316" y="438" class="box-title">2. Semantic Cache</text>
+  <line x1="316" y1="447" x2="514" y2="447" stroke="#155e75" stroke-width="1" />
+  <text x="316" y="468" class="box-text">• Redis In-Memory Vector</text>
+  <text x="316" y="490" class="box-text">• Cosine Threshold: 0.93</text>
+  <text x="316" y="512" class="box-text">• ACL-Scoped Cache Keys</text>
+  <text x="316" y="534" class="box-text">• Hit -&gt; ~35ms Fast Return</text>
+
+  <line x1="530" y1="486" x2="573" y2="486" class="arrow-cyan" marker-end="url(#m-cyan)" />
+  <text x="551" y="478" text-anchor="middle" class="mono-badge" style="fill:#67e8f9;">Miss</text>
+
+  
+  <rect x="575" y="414" width="265" height="145" class="card-agent" />
+  <text x="591" y="438" class="box-title">3. Adaptive Intent Router</text>
+  <line x1="591" y1="447" x2="824" y2="447" stroke="#581c87" stroke-width="1" />
+  <text x="591" y="468" class="box-text">• SLM Complexity Classifier</text>
+  <text x="591" y="490" class="box-text">• Simple -&gt; HyDE / Query Rewrite</text>
+  <text x="591" y="512" class="box-text">• Relational -&gt; GraphRAG Path</text>
+  <text x="591" y="534" class="box-text">• Compound -&gt; Agentic Planner</text>
+
+  <line x1="840" y1="486" x2="888" y2="486" class="arrow-cyan" marker-end="url(#m-cyan)" />
+
+  
+  <rect x="890" y="414" width="310" height="145" class="card-online" />
+  <text x="906" y="438" class="box-title">4. Tri-Modal Hybrid Retrieval</text>
+  <line x1="906" y1="447" x2="1184" y2="447" stroke="#155e75" stroke-width="1" />
+  <text x="906" y="468" class="box-text">• Zero-Trust ACL Pre-Filtering</text>
+  <text x="906" y="490" class="box-text">• Parallel Dense + BM25 + Graph</text>
+  <text x="906" y="512" class="box-text">• Top-50 Candidates per Index</text>
+  <text x="906" y="534" class="box-text">• Metadata &amp; Temporal Boosting</text>
+
+  <line x1="1200" y1="486" x2="1243" y2="486" class="arrow-cyan" marker-end="url(#m-cyan)" />
+
+  
+  <rect x="1245" y="414" width="305" height="145" class="card-online" />
+  <text x="1261" y="438" class="box-title">5. RRF Fusion &amp; Reranker</text>
+  <line x1="1261" y1="447" x2="1534" y2="447" stroke="#155e75" stroke-width="1" />
+  <text x="1261" y="468" class="box-text">• Reciprocal Rank Fusion (k=60)</text>
+  <text x="1261" y="490" class="box-text">• Cross-Encoder / Listwise Score</text>
+  <text x="1261" y="512" class="box-text">• Cohere v5 / BGE-Reranker-v2</text>
+  <text x="1261" y="534" class="box-text">• Prunes Top-150 -&gt; Top-6 Chunks</text>
+
+  
+  <line x1="1397" y1="559" x2="1397" y2="636" class="arrow-cyan" marker-end="url(#m-cyan)" />
+
+  
+  
+  <rect x="1245" y="638" width="305" height="150" class="card-online" />
+  <text x="1261" y="662" class="box-title">6. Context Assembly &amp; Pack</text>
+  <line x1="1261" y1="671" x2="1534" y2="671" stroke="#155e75" stroke-width="1" />
+  <text x="1261" y="692" class="box-text">• Child-to-Parent Expansion</text>
+  <text x="1261" y="714" class="box-text">• Overlap Deduplication</text>
+  <text x="1261" y="736" class="box-text">• Lost-in-the-Middle Reorder</text>
+  <text x="1261" y="758" class="box-text">• KV-Cache Prefix Alignment</text>
+
+  <line x1="1245" y1="713" x2="1202" y2="713" class="arrow-purple" marker-end="url(#m-purple)" />
+
+  
+  <rect x="890" y="638" width="310" height="150" class="card-agent" />
+  <text x="906" y="662" class="box-title">7. CRAG / Agentic Loop Gate</text>
+  <line x1="906" y1="671" x2="1184" y2="671" stroke="#581c87" stroke-width="1" />
+  <text x="906" y="692" class="box-text">• SLM Context Relevance Grader</text>
+  <text x="906" y="714" class="box-text">• Ambiguous -&gt; Sub-Query Re-Plan</text>
+  <text x="906" y="736" class="box-text">• Missing -&gt; Web / SQL Tool Call</text>
+  <text x="906" y="758" class="box-text">• Sufficient -&gt; Proceed to LLM</text>
+
+  
+  <path d="M 1045 638 L 1045 598 L 707 598 L 707 561" class="arrow-dashed" marker-end="url(#m-purple)" />
+  <rect x="782" y="586" width="188" height="22" rx="4" fill="#1e1b4b" stroke="#7e22ce" stroke-width="1" />
+  <text x="876" y="601" text-anchor="middle" class="mono-badge" style="fill:#d8b4fe;">Iterative Re-Query (Max 3 Hops)</text>
+
+  <line x1="890" y1="713" x2="842" y2="713" class="arrow-cyan" marker-end="url(#m-cyan)" />
+
+  
+  <rect x="565" y="638" width="275" height="150" class="card-online" />
+  <text x="581" y="662" class="box-title">8. Grounded Generation</text>
+  <line x1="581" y1="671" x2="824" y2="671" stroke="#155e75" stroke-width="1" />
+  <text x="581" y="692" class="box-text">• Frontier / Reasoning LLM</text>
+  <text x="581" y="714" class="box-text">• Strict Context-Only Policy</text>
+  <text x="581" y="736" class="box-text">• Inline Span Citations [doc:id]</text>
+  <text x="581" y="758" class="box-text">• Structured JSON / Token Stream</text>
+
+  <line x1="565" y1="713" x2="522" y2="713" class="arrow-green" marker-end="url(#m-green)" />
+
+  
+  <rect x="280" y="638" width="240" height="150" class="card-guard" />
+  <text x="296" y="662" class="box-title">9. Faithfulness Gate</text>
+  <line x1="296" y1="671" x2="504" y2="671" stroke="#065f46" stroke-width="1" />
+  <text x="296" y="692" class="box-text">• NLI Judge (&gt;0.90 Threshold)</text>
+  <text x="296" y="714" class="box-text">• Hallucination &amp; PII Audit</text>
+  <text x="296" y="736" class="box-text">• Fail -&gt; Regenerate / Abstain</text>
+  <text x="296" y="758" class="box-text">• Pass -&gt; Async Cache Write</text>
+
+  
+  <line x1="415" y1="638" x2="415" y2="561" class="arrow-cache" marker-end="url(#m-green)" />
+  <text x="422" y="601" class="mono-badge" style="fill:#6ee7b7;">Write Verified Cache</text>
+
+  <line x1="280" y1="713" x2="237" y2="713" class="arrow-green" marker-end="url(#m-green)" />
+
+  
+  <rect x="50" y="638" width="185" height="150" class="card-guard" />
+  <text x="66" y="662" class="box-title">10. Verified Output</text>
+  <line x1="66" y1="671" x2="219" y2="671" stroke="#065f46" stroke-width="1" />
+  <text x="66" y="692" class="box-text">• Streamed Answer</text>
+  <text x="66" y="714" class="box-text">• Clickable Citations</text>
+  <text x="66" y="736" class="box-text">• Faithfulness Score</text>
+  <text x="66" y="758" class="box-text">• User Feedback Hook</text>
+
+  
+  <path d="M 300 542 L 275 542 L 275 618 L 142 618 L 142 636" class="arrow-cache" marker-end="url(#m-green)" />
+  <text x="210" y="612" text-anchor="middle" class="mono-badge" style="fill:#6ee7b7;">Cache Hit (~35ms)</text>
+
+  
+  <rect x="50" y="808" width="1500" height="40" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+  <text x="800" y="832" text-anchor="middle" class="mono-badge" style="fill:#94a3b8;">ASYNC OPEN-TELEMETRY EVENT STREAM (TRACE SPANS, RETRIEVAL SCORES, TOKEN USAGE, GUARDRAIL FLAGS, USER FEEDBACK)</text>
+
+  
+  
+  
+  <rect x="30" y="884" width="1540" height="176" class="swimlane" />
+  <text x="50" y="908" class="lane-title" style="fill:#9ca3af;">3. CONTINUOUS EVALUATION, OBSERVABILITY &amp; ZERO-TRUST GOVERNANCE PLANE</text>
+
+  
+  <rect x="50" y="924" width="355" height="118" class="card-eval" />
+  <text x="66" y="948" class="box-title">OpenTelemetry &amp; Tracing</text>
+  <line x1="66" y1="957" x2="389" y2="957" stroke="#374151" stroke-width="1" />
+  <text x="66" y="978" class="box-text">• Langfuse / LangSmith span tracing</text>
+  <text x="66" y="1000" class="box-text">• Stage P50/P95 latency &amp; cost budgets</text>
+  <text x="66" y="1022" class="box-text">• Semantic cache hit-rate telemetry</text>
+
+  
+  <rect x="425" y="924" width="355" height="118" class="card-eval" />
+  <text x="441" y="948" class="box-title">Automated RAG Evals (CI/CD)</text>
+  <line x1="441" y1="957" x2="764" y2="957" stroke="#374151" stroke-width="1" />
+  <text x="441" y="978" class="box-text">• RAGAS &amp; DeepEval regression gates</text>
+  <text x="441" y="1000" class="box-text">• Context Precision, Recall &amp; MRR</text>
+  <text x="441" y="1022" class="box-text">• Golden dataset shadow evaluation</text>
+
+  
+  <rect x="800" y="924" width="355" height="118" class="card-eval" />
+  <text x="816" y="948" class="box-title">Index Freshness &amp; Drift Monitor</text>
+  <line x1="816" y1="957" x2="1139" y2="957" stroke="#374151" stroke-width="1" />
+  <text x="816" y="978" class="box-text">• CDC replication lag &amp; deletion sync</text>
+  <text x="816" y="1000" class="box-text">• Embedding drift &amp; zero-hit alerts</text>
+  <text x="816" y="1022" class="box-text">• Automated chunk/model re-indexing</text>
+
+  
+  <rect x="1175" y="924" width="375" height="118" class="card-eval" />
+  <text x="1191" y="948" class="box-title">Enterprise Security &amp; Governance</text>
+  <line x1="1191" y1="957" x2="1534" y2="957" stroke="#374151" stroke-width="1" />
+  <text x="1191" y="978" class="box-text">• End-to-end RBAC/ABAC ACL inheritance</text>
+  <text x="1191" y="1000" class="box-text">• Pre-index PII vaulting &amp; redaction</text>
+  <text x="1191" y="1022" class="box-text">• Immutable audit logs &amp; tenant quotas</text>
+</svg>
