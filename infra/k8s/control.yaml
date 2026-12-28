@@ -1,0 +1,103 @@
+# Control plane: control-api holds release manifests, gate runs, traces, and
+# rollout state in a single JSON state file. A single replica with a
+# ReadWriteOnce volume is intentional for the walking skeleton; production
+# replaces state.json with Postgres (see IMPLEMENTATION.md).
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: control-state
+  namespace: rag-platform
+  labels:
+    app.kubernetes.io/name: control-api
+    app.kubernetes.io/part-of: rag-platform
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: control-api
+  namespace: rag-platform
+  labels:
+    app.kubernetes.io/name: control-api
+    app.kubernetes.io/part-of: rag-platform
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: control-api
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: control-api
+        app.kubernetes.io/part-of: rag-platform
+    spec:
+      containers:
+        - name: control-api
+          image: rag-platform-go:local
+          imagePullPolicy: IfNotPresent
+          command: ["/app/bin/control-api"]
+          env:
+            - name: CONTROL_ADDR
+              value: ":8083"
+            - name: CONTROL_STATE_FILE
+              value: /data/control/state.json
+            - name: GATEWAY_URL
+              value: http://gateway:8080
+            - name: INGESTION_URL
+              value: http://ingestion-api:8084
+            - name: EVAL_GOLDEN_DIR
+              value: /app/eval/golden
+            - name: INDEX_VERSION
+              value: "1"
+          ports:
+            - name: http
+              containerPort: 8083
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8083
+            initialDelaySeconds: 2
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8083
+            initialDelaySeconds: 5
+            periodSeconds: 20
+          volumeMounts:
+            - name: control-state
+              mountPath: /data
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+      volumes:
+        - name: control-state
+          persistentVolumeClaim:
+            claimName: control-state
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: control-api
+  namespace: rag-platform
+  labels:
+    app.kubernetes.io/name: control-api
+    app.kubernetes.io/part-of: rag-platform
+spec:
+  selector:
+    app.kubernetes.io/name: control-api
+  ports:
+    - name: http
+      port: 8083
+      targetPort: 8083

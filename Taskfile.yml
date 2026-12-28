@@ -1,0 +1,70 @@
+# Taskfile for https://taskfile.dev (optional convenience wrapper; the scripts
+# in scripts/ and the commands in IMPLEMENTATION.md work without it).
+version: "3"
+
+vars:
+  GO_PACKAGES: ./serving/cmd/... ./control/cmd/...
+
+tasks:
+  build:
+    desc: Sync Python dependencies and build Go binaries into bin/
+    cmds:
+      - cmd: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1
+        platforms: [windows]
+      - cmd: uv sync --frozen && mkdir -p bin && go build -o bin/ {{.GO_PACKAGES}}
+        platforms: [linux, darwin]
+
+  test:
+    desc: Run Go and Python tests (including the end-to-end integration test)
+    cmds:
+      - go test ./...
+      - uv run pytest
+
+  lint:
+    desc: Lint Python and vet Go sources
+    cmds:
+      - uv run ruff check .
+      - go vet ./...
+
+  fmt:
+    desc: Format Go and Python sources
+    cmds:
+      - gofmt -w internal serving control
+      - uv run ruff format .
+
+  dev:start:
+    desc: Start all six services with fresh state (Windows PowerShell)
+    platforms: [windows]
+    cmds:
+      - powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev.ps1 -Fresh
+
+  dev:stop:
+    desc: Stop all locally started services (Windows PowerShell)
+    platforms: [windows]
+    cmds:
+      - powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev.ps1 -Action stop
+
+  dev:status:
+    desc: Show local service status and health (Windows PowerShell)
+    platforms: [windows]
+    cmds:
+      - powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev.ps1 -Action status
+
+  smoke:
+    desc: Run the live smoke test and release gates against a running stack
+    cmds:
+      - uv run python scripts/smoke.py
+
+  compose:up:
+    desc: Start the Docker Compose stack (Qdrant backend)
+    cmds:
+      - docker compose -f infra/compose/docker-compose.yml up --build
+
+  compose:down:
+    desc: Stop the Docker Compose stack and remove volumes
+    cmds:
+      - docker compose -f infra/compose/docker-compose.yml down -v
+
+  verify:
+    desc: Run lint and tests
+    deps: [lint, test]

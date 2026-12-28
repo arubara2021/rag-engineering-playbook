@@ -62,6 +62,37 @@ The architecture is organized into **three planes** across **nine stages (00 thr
 
 ---
 
+## Walking Skeleton Implementation
+
+This blueprint is implemented as a runnable, end-to-end **walking skeleton** using a Python (ingestion + ML fakes) and Go (serving + control) split over protobuf-shaped JSON contracts:
+
+- All nine stages (00–08) are wired: ingest a document, ask a question, receive a verified cited answer, and run the release gates.
+- Six local services: `ml-api` (`:8085`), `ingestion-api` (`:8084`), `retrieval` (`:8081`), `orchestrator` (`:8082`), `gateway` (`:8080`), and `control-api` (`:8083`).
+- Deterministic lexical stand-ins replace GPU models and external stores, so no Docker, GPU, or API keys are required. The `INDEX_BACKEND=qdrant` adapter and Docker Compose stack are included for a Qdrant-backed run.
+- See [IMPLEMENTATION.md](IMPLEMENTATION.md) for the stage-by-stage code map, configuration reference, limitations, and production roadmap, and [ADR-004](adr/004-polyglot-python-go.md) for the language-split decision.
+
+### Quick start (Windows PowerShell)
+
+```powershell
+.\scripts\build.ps1                 # uv sync + build Go binaries into bin/
+.\scripts\dev.ps1 -Fresh            # start all six services with fresh data/
+.\scripts\smoke.ps1                 # ingest, query, cache, tenant probe, gates
+.\scripts\dev.ps1 -Action stop      # stop services
+
+uv run pytest                       # Python unit tests + self-contained end-to-end test
+go test ./...                       # Go unit tests
+```
+
+```bash
+# Docker Compose (Qdrant backend; see infra/compose/docker-compose.yml)
+docker compose -f infra/compose/docker-compose.yml up --build
+uv run python scripts/smoke.py
+```
+
+Contract field names are identical across `contracts/proto/rag/v1/*.proto`, `contracts/python/rag_contracts/`, and `internal/contracts/`.
+
+---
+
 ## Documentation and Decisions
 
 ### Stage Specifications (`docs/`)
@@ -83,6 +114,11 @@ The architecture is organized into **three planes** across **nine stages (00 thr
 - [ADR-001: Why Parent-Child Hierarchical Chunking](adr/001-why-parent-child-chunking.md)
 - [ADR-002: Why Dual-Channel Hybrid Retrieval](adr/002-why-hybrid-retrieval.md)
 - [ADR-003: Why Late Chunking via Token-Level Span Pooling](adr/003-why-late-chunking.md)
+- [ADR-004: Why a Polyglot Python + Go Split](adr/004-polyglot-python-go.md)
+
+### Implementation
+
+- [Implementation Guide](IMPLEMENTATION.md) — stage-by-stage code map, fakes, configuration, tests, and production roadmap
 
 ---
 
@@ -91,12 +127,14 @@ The architecture is organized into **three planes** across **nine stages (00 thr
 ```text
 rag-engineering-playbook/
 ├── README.md
+├── IMPLEMENTATION.md
 ├── RAG.SVG
 ├── RAGPIPELINE.SVG
 ├── adr/
 │   ├── 001-why-parent-child-chunking.md
 │   ├── 002-why-hybrid-retrieval.md
-│   └── 003-why-late-chunking.md
+│   ├── 003-why-late-chunking.md
+│   └── 004-polyglot-python-go.md
 ├── assets/
 │   ├── 00-pipeline-overview.svg
 │   ├── 01-parsing.svg
@@ -108,13 +146,46 @@ rag-engineering-playbook/
 │   ├── 07-generation.svg
 │   ├── 08-control-loop.svg
 │   └── RAGPIPELINE.SVG
-└── docs/
-    ├── 00-intake.md
-    ├── 01-parsing.md
-    ├── 02-cleaning.md
-    ├── 03-chunking.md
-    ├── 04-embedding-indexing.md
-    ├── 05-query-routing.md
-    ├── 06-retrieval.md
-    ├── 07-generation.md
-    └── 08-control-loop.md
+├── docs/
+│   ├── 00-intake.md
+│   ├── 01-parsing.md
+│   ├── 02-cleaning.md
+│   ├── 03-chunking.md
+│   ├── 04-embedding-indexing.md
+│   ├── 05-query-routing.md
+│   ├── 06-retrieval.md
+│   ├── 07-generation.md
+│   └── 08-control-loop.md
+├── contracts/
+│   ├── proto/rag/v1/           frozen gRPC/protobuf contract
+│   └── python/rag_contracts/   Pydantic wire models + deterministic ML helpers
+├── eval/
+│   ├── golden/                 golden document + queries.json
+│   ├── src/rag_eval/           offline metrics + runner
+│   └── tests/
+├── ingestion/
+│   ├── src/rag_ingest/         stages 00–04 (intake → indexing) + FastAPI
+│   └── tests/
+├── ml/
+│   ├── src/rag_ml/             deterministic ML endpoints
+│   └── tests/
+├── serving/
+│   ├── cmd/                    gateway, retrieval, orchestrator
+│   └── internal/               cache, router, gateway, retrieval, index, rerank, generation, verify
+├── control/
+│   ├── cmd/                    control-api, gate-runner, rollout-controller
+│   └── internal/               api, state, manifest, gates, attribution, feedback, canary
+├── internal/                   shared Go packages (contracts, query, tenancy, versions, servicehost, ...)
+├── infra/
+│   ├── docker/                 Python + Go Dockerfiles
+│   ├── compose/                docker-compose.yml (Qdrant backend)
+│   ├── k8s/                    kustomize manifests
+│   ├── observability/          OTLP collector config
+│   └── terraform/              cloud topology notes
+├── scripts/                    build.ps1, dev.ps1, stop.ps1, smoke.ps1, smoke.py
+├── tests/integration/          self-contained end-to-end test
+├── .github/workflows/          ci.yml, golden-gate.yml, release.yml
+├── Taskfile.yml
+├── pyproject.toml / uv.lock
+└── go.mod
+```

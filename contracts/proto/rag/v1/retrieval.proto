@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package rag.v1;
+
+import "rag/v1/common.proto";
+import "rag/v1/query.proto";
+
+option go_package = "ragplatform/contracts/gen/go/rag/v1;ragv1";
+
+message Candidate {
+  string chunk_id = 1;
+  string parent_id = 2;
+  string tenant_id = 3;
+  string document_id = 4;
+  int32 document_version = 5;
+  int32 index_gen = 6;
+  int32 dense_rank = 7;
+  int32 sparse_rank = 8;
+  double rrf_score = 9;
+  double reranker_score = 10;
+  string modality = 11;
+  string child_text = 12;
+  string parent_text = 13;
+  repeated int32 page_anchors = 14;
+  repeated BBox bboxes = 15;
+  repeated string channel_attribution = 16;
+  double sufficiency_signal = 17;
+}
+
+message RankedEvidenceSet {
+  string query_id = 1;
+  string tenant_id = 2;
+  repeated Candidate candidates = 3;
+  double top_score = 4;
+  map<string, double> score_distribution = 5;
+}
+
+message RetrieveRequest {
+  QueryExecutionPlan plan = 1;
+}

@@ -1,0 +1,235 @@
+# Walking skeleton stack for Docker users.
+#
+#   docker compose -f infra/compose/docker-compose.yml up --build
+#   uv run python scripts/smoke.py
+#   docker compose -f infra/compose/docker-compose.yml down -v
+#
+# The default profile runs all six skeleton services against Qdrant:
+#   gateway :8080, retrieval :8081, orchestrator :8082, control-api :8083,
+#   ingestion-api :8084, ml-api :8085, qdrant :6333/:6334.
+#
+# Optional profiles (not wired into the skeleton services yet):
+#   --profile observability  OTLP collector for future trace/metric export
+#   --profile roadmap        Postgres, Valkey, MinIO reserved for later phases
+name: rag-platform
+
+x-python-service: &python-service
+  build:
+    context: ../..
+    dockerfile: infra/docker/python.Dockerfile
+  image: rag-platform-python:local
+  restart: unless-stopped
+
+x-go-service: &go-service
+  build:
+    context: ../..
+    dockerfile: infra/docker/go.Dockerfile
+  image: rag-platform-go:local
+  restart: unless-stopped
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+
+  ml-api:
+    <<: *python-service
+    command: ["uvicorn", "rag_ml.api:app", "--host", "0.0.0.0", "--port", "8085"]
+    ports:
+      - "8085:8085"
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8085/healthz', timeout=2)",
+        ]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 10s
+
+  ingestion-api:
+    <<: *python-service
+    command: ["uvicorn", "rag_ingest.api:app", "--host", "0.0.0.0", "--port", "8084"]
+    environment:
+      ML_API_URL: http://ml-api:8085
+      INDEX_BACKEND: qdrant
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: rag_chunks
+      INDEX_GEN: "1"
+      DOCUMENT_REGISTRY_FILE: /app/data/documents.json
+    ports:
+      - "8084:8084"
+    volumes:
+      - ingestion_data:/app/data
+    depends_on:
+      ml-api:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8084/healthz', timeout=2)",
+        ]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 10s
+
+  retrieval:
+    <<: *go-service
+    command: ["/app/bin/retrieval"]
+    environment:
+      RETRIEVAL_ADDR: "0.0.0.0:8081"
+      INDEX_BACKEND: qdrant
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: rag_chunks
+      INDEX_GEN: "1"
+      ML_API_URL: http://ml-api:8085
+    ports:
+      - "8081:8081"
+    depends_on:
+      ml-api:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8081/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  orchestrator:
+    <<: *go-service
+    command: ["/app/bin/orchestrator"]
+    environment:
+      ORCHESTRATOR_ADDR: "0.0.0.0:8082"
+      ML_API_URL: http://ml-api:8085
+      MIN_EVIDENCE_SCORE: "0.05"
+    ports:
+      - "8082:8082"
+    depends_on:
+      ml-api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8082/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  control-api:
+    <<: *go-service
+    command: ["/app/bin/control-api"]
+    environment:
+      CONTROL_ADDR: "0.0.0.0:8083"
+      CONTROL_STATE_FILE: /data/control/state.json
+      GATEWAY_URL: http://gateway:8080
+      INGESTION_URL: http://ingestion-api:8084
+      EVAL_GOLDEN_DIR: /app/eval/golden
+      INDEX_VERSION: "1"
+    ports:
+      - "8083:8083"
+    volumes:
+      - control_data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8083/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  gateway:
+    <<: *go-service
+    command: ["/app/bin/gateway"]
+    environment:
+      GATEWAY_ADDR: "0.0.0.0:8080"
+      RETRIEVAL_URL: http://retrieval:8081
+      ORCHESTRATOR_URL: http://orchestrator:8082
+      CONTROL_URL: http://control-api:8083
+      INDEX_GEN: "1"
+      CACHE_TTL_SECONDS: "300"
+      CACHE_MAX_ENTRIES: "2048"
+    ports:
+      - "8080:8080"
+    depends_on:
+      retrieval:
+        condition: service_healthy
+      orchestrator:
+        condition: service_healthy
+      control-api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  # --- Optional profiles ----------------------------------------------------
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.111.0
+    profiles: ["observability"]
+    restart: unless-stopped
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ../observability/otel-collector.yaml:/etc/otelcol/config.yaml:ro
+    ports:
+      - "4317:4317"
+      - "4318:4318"
+
+  # Reserved for later phases: durable control-plane state, semantic cache, and
+  # object storage for raw/normalized documents. The skeleton uses file storage.
+  postgres:
+    image: postgres:16-alpine
+    profiles: ["roadmap"]
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-rag}
+      POSTGRES_USER: ${POSTGRES_USER:-rag}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rag}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  valkey:
+    image: valkey/valkey:8-alpine
+    profiles: ["roadmap"]
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+
+  minio:
+    image: minio/minio:latest
+    profiles: ["roadmap"]
+    restart: unless-stopped
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minio}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minio12345}
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+
+volumes:
+  qdrant_storage: {}
+  ingestion_data: {}
+  control_data: {}
+  postgres_data: {}
+  minio_data: {}

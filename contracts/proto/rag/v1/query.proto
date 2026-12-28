@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package rag.v1;
+
+import "rag/v1/common.proto";
+
+option go_package = "ragplatform/contracts/gen/go/rag/v1;ragv1";
+
+message QueryRequest {
+  string tenant_id = 1;
+  string query = 2;
+  repeated map<string, string> conversation = 3;
+  int32 top_k = 4;
+}
+
+message QueryExecutionPlan {
+  string query_id = 1;
+  string tenant_id = 2;
+  string original_query = 3;
+  repeated string transformed_queries = 4;
+  string cache_status = 5; // miss | hit | bypass
+  int32 complexity_tier = 6;
+  int32 top_k = 7;
+  double mmr_lambda = 8;
+  int32 hop_count = 9;
+  double dense_weight = 10;
+  double sparse_weight = 11;
+  string fallback_policy = 12;
+  int32 index_gen = 13;
+}

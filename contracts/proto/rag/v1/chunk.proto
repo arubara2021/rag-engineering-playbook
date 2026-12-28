@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package rag.v1;
+
+import "rag/v1/common.proto";
+
+option go_package = "ragplatform/contracts/gen/go/rag/v1;ragv1";
+
+message ParentUnit {
+  string parent_id = 1;
+  string tenant_id = 2;
+  string document_id = 3;
+  int32 document_version = 4;
+  int32 index_gen = 5;
+  repeated string heading_path = 6;
+  string text = 7;
+  repeated int32 page_anchors = 8;
+  repeated BBox bboxes = 9;
+  string modality = 10;
+}
+
+message ChunkUnit {
+  string chunk_id = 1;
+  string parent_id = 2;
+  string tenant_id = 3;
+  string document_id = 4;
+  int32 document_version = 5;
+  int32 index_gen = 6;
+  string modality = 7;
+  int32 child_index = 8;
+  TokenSpan token_span = 9;
+  string index_text = 10;
+  string payload_text = 11;
+  repeated int32 page_anchors = 12;
+  repeated BBox bboxes = 13;
+}
+
+message IndexedChunk {
+  ChunkUnit chunk = 1;
+  ParentUnit parent = 2;
+  repeated float dense_vector = 3;
+  repeated uint32 sparse_indices = 4;
+  repeated float sparse_values = 5;
+}

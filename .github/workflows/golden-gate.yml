@@ -1,0 +1,106 @@
+name: golden-gate
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * *"
+  pull_request:
+    paths:
+      - "eval/golden/**"
+      - "contracts/**"
+      - "ingestion/**"
+      - "ml/**"
+      - "serving/**"
+      - "control/**"
+      - "internal/**"
+      - "scripts/smoke.py"
+
+permissions:
+  contents: read
+
+jobs:
+  golden-gate:
+    name: Boot stack and run golden-set release gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONPATH: ${{ github.workspace }}/contracts/python:${{ github.workspace }}/ingestion/src:${{ github.workspace }}/ml/src:${{ github.workspace }}/eval/src
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Sync and build
+        run: |
+          uv sync --frozen
+          go build -o bin/ ./serving/cmd/... ./control/cmd/...
+
+      - name: Boot services and run smoke + gates
+        run: |
+          set -euo pipefail
+          mkdir -p data logs
+          pids=()
+          cleanup() {
+            for pid in "${pids[@]}"; do
+              kill "$pid" 2>/dev/null || true
+            done
+          }
+          trap cleanup EXIT
+
+          .venv/bin/python -m uvicorn rag_ml.api:app --app-dir ml/src \
+            --host 127.0.0.1 --port 8085 >logs/ml-api.log 2>&1 &
+          pids+=($!)
+
+          ML_API_URL=http://127.0.0.1:8085 INDEX_BACKEND=file \
+            INDEX_FILE=data/index.json DOCUMENT_REGISTRY_FILE=data/documents.json INDEX_GEN=1 \
+            .venv/bin/python -m uvicorn rag_ingest.api:app --app-dir ingestion/src \
+            --host 127.0.0.1 --port 8084 >logs/ingestion-api.log 2>&1 &
+          pids+=($!)
+
+          RETRIEVAL_ADDR=127.0.0.1:8081 INDEX_BACKEND=file INDEX_FILE=data/index.json \
+            INDEX_GEN=1 ML_API_URL=http://127.0.0.1:8085 \
+            ./bin/retrieval >logs/retrieval.log 2>&1 &
+          pids+=($!)
+
+          ORCHESTRATOR_ADDR=127.0.0.1:8082 ML_API_URL=http://127.0.0.1:8085 \
+            MIN_EVIDENCE_SCORE=0.05 \
+            ./bin/orchestrator >logs/orchestrator.log 2>&1 &
+          pids+=($!)
+
+          CONTROL_ADDR=127.0.0.1:8083 CONTROL_STATE_FILE=data/control/state.json \
+            GATEWAY_URL=http://127.0.0.1:8080 INGESTION_URL=http://127.0.0.1:8084 \
+            EVAL_GOLDEN_DIR=eval/golden INDEX_VERSION=1 \
+            ./bin/control-api >logs/control-api.log 2>&1 &
+          pids+=($!)
+
+          GATEWAY_ADDR=127.0.0.1:8080 RETRIEVAL_URL=http://127.0.0.1:8081 \
+            ORCHESTRATOR_URL=http://127.0.0.1:8082 CONTROL_URL=http://127.0.0.1:8083 \
+            INDEX_GEN=1 CACHE_TTL_SECONDS=300 CACHE_MAX_ENTRIES=2048 \
+            ./bin/gateway >logs/gateway.log 2>&1 &
+          pids+=($!)
+
+          for port in 8085 8084 8081 8082 8083 8080; do
+            healthy=0
+            for _ in $(seq 1 60); do
+              if curl -fsS "http://127.0.0.1:${port}/healthz" >/dev/null 2>&1; then
+                healthy=1
+                break
+              fi
+              sleep 0.5
+            done
+            if [ "$healthy" -ne 1 ]; then
+              echo "service on port ${port} did not become healthy" >&2
+              cat logs/*.log >&2 || true
+              exit 1
+            fi
+          done
+
+          uv run python scripts/smoke.py

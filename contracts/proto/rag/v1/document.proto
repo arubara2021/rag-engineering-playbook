@@ -1,0 +1,97 @@
+syntax = "proto3";
+
+package rag.v1;
+
+import "rag/v1/common.proto";
+
+option go_package = "ragplatform/contracts/gen/go/rag/v1;ragv1";
+
+message RawDocument {
+  string tenant_id = 1;
+  string filename = 2;
+  string content_type = 3;
+  string text = 4;
+  map<string, string> metadata = 5;
+}
+
+message IntakeResult {
+  string tenant_id = 1;
+  string document_id = 2;
+  string filename = 3;
+  string detected_format = 4;
+  string modality = 5;
+  string encoding = 6;
+  int64 size_bytes = 7;
+  bool accepted = 8;
+  string reason = 9;
+  int32 document_version = 10;
+  int32 index_gen = 11;
+}
+
+message HeadingNode {
+  string id = 1;
+  int32 level = 2;
+  string text = 3;
+  repeated HeadingNode children = 4;
+}
+
+message Block {
+  string block_id = 1;
+  string kind = 2; // paragraph | heading | table | code | equation
+  string text = 3;
+  int32 page = 4;
+  BBox bbox = 5;
+  repeated string heading_path = 6;
+  bool protected = 7;
+}
+
+message TableBlock {
+  string table_id = 1;
+  int32 page = 2;
+  BBox bbox = 3;
+  string caption = 4;
+  repeated string headers = 5;
+  repeated string rows_flat = 6; // row-major flattened cells
+  int32 column_count = 7;
+  repeated string heading_path = 8;
+}
+
+message DocumentTree {
+  string tenant_id = 1;
+  string document_id = 2;
+  int32 document_version = 3;
+  string filename = 4;
+  string intent = 5;
+  repeated HeadingNode heading_tree = 6;
+  repeated Block blocks = 7;
+  repeated TableBlock tables = 8;
+  map<int32, string> page_modality = 9;
+  repeated string reading_order = 10;
+  map<string, string> provenance = 11;
+}
+
+message RemovalRecord {
+  string span_id = 1;
+  int32 page = 2;
+  BBox bbox = 3;
+  string rule = 4;
+  double confidence = 5;
+  string reason_code = 6;
+  string reversible_pointer = 7;
+  int32 offset_delta = 8;
+}
+
+message AuditRecord {
+  string tenant_id = 1;
+  string document_id = 2;
+  int32 document_version = 3;
+  repeated RemovalRecord removed = 4;
+  int32 blocks_in = 5;
+  int32 blocks_out = 6;
+  map<string, string> quality = 7;
+}
+
+message CleanedDocument {
+  DocumentTree document = 1;
+  AuditRecord audit = 2;
+}

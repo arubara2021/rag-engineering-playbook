@@ -1,0 +1,48 @@
+syntax = "proto3";
+
+package rag.v1;
+
+import "rag/v1/common.proto";
+import "rag/v1/query.proto";
+import "rag/v1/retrieval.proto";
+
+option go_package = "ragplatform/contracts/gen/go/rag/v1;ragv1";
+
+message Citation {
+  string document_id = 1;
+  string chunk_id = 2;
+  int32 page = 3;
+  BBox bbox = 4;
+  string quote_span = 5;
+  string quote_text = 6;
+}
+
+message Claim {
+  string claim_id = 1;
+  string claim_text = 2;
+  string verdict = 3; // entailed | neutral | contradicted
+  double entailment_score = 4;
+  repeated Citation citations = 5;
+}
+
+message VerifiedGenerationResponse {
+  string request_id = 1;
+  string query_id = 2;
+  string tenant_id = 3;
+  int32 document_version = 4;
+  int32 index_gen = 5;
+  string answer = 6;
+  repeated Claim claims = 7;
+  repeated string escalation_path = 8;
+  repeated string model_tiers_used = 9;
+  TokenUsage token_usage = 10;
+  bool abstention = 11;
+  string cache_status = 12;
+  string trace_id = 13;
+}
+
+message GenerateRequest {
+  QueryExecutionPlan plan = 1;
+  RankedEvidenceSet evidence = 2;
+  string trace_id = 3;
+}

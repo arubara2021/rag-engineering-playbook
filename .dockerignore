@@ -1,0 +1,29 @@
+# Local build artifacts and state
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+bin/
+data/
+logs/
+*.log
+
+# Version control and editor noise
+.git/
+.github/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Docker build inputs that are not needed in images
+infra/compose/
+infra/k8s/
+infra/terraform/
+docs/
+assets/
+adr/
+RAG.SVG
+RAGPIPELINE.SVG

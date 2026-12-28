@@ -1,0 +1,82 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify release candidate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Sync and check
+        run: |
+          uv sync --frozen
+          test -z "$(gofmt -l internal serving control)"
+          uv run ruff check .
+
+      - name: Test
+        run: |
+          go vet ./...
+          go test ./...
+          uv run pytest
+
+  package:
+    name: Build service binaries
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+
+      - name: Build Go binaries
+        run: |
+          mkdir -p dist/bin
+          go build -trimpath -o dist/bin/ ./serving/cmd/... ./control/cmd/...
+          cp -r eval/golden dist/golden
+          (cd dist && sha256sum bin/* > SHA256SUMS)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rag-skeleton-${{ github.ref_name }}
+          path: dist/
+          retention-days: 14
+
+  images:
+    name: Build container images
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Python plane image
+        run: docker build -f infra/docker/python.Dockerfile -t "rag-platform-python:${GITHUB_REF_NAME}" .
+
+      - name: Build Go plane image
+        run: docker build -f infra/docker/go.Dockerfile -t "rag-platform-go:${GITHUB_REF_NAME}" .
+
+      # Registry push is intentionally omitted: configure a registry, login
+      # action, and credentials before uncommenting this step.
+      - name: List built images
+        run: docker image ls --filter "reference=rag-platform-*"

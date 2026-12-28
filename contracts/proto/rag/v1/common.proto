@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package rag.v1;
+
+option go_package = "ragplatform/contracts/gen/go/rag/v1;ragv1";
+
+message BBox {
+  double x0 = 1;
+  double y0 = 2;
+  double x1 = 3;
+  double y1 = 4;
+}
+
+message PageAnchor {
+  int32 page = 1;
+  BBox bbox = 2;
+}
+
+message TokenSpan {
+  int32 start = 1;
+  int32 end = 2;
+}
+
+message TokenUsage {
+  int32 system = 1;
+  int32 evidence = 2;
+  int32 reasoning = 3;
+  int32 output = 4;
+}

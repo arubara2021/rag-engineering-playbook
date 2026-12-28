@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+package rag.v1;
+
+option go_package = "ragplatform/contracts/gen/go/rag/v1;ragv1";
+
+message ReleaseManifest {
+  string manifest_id = 1;
+  string created_at = 2;
+  int32 index_version = 3;
+  string embedding_model_version = 4;
+  string reranker_version = 5;
+  string generator_model_version = 6;
+  string prompt_version = 7;
+  string routing_policy_version = 8;
+  string signature = 9;
+}
+
+message GateResult {
+  string gate_id = 1;
+  bool passed = 2;
+  map<string, double> metrics = 3;
+  map<string, double> thresholds = 4;
+  repeated string failures = 5;
+  string created_at = 6;
+}
+
+message ControlTraceEvent {
+  string trace_id = 1;
+  string tenant_id = 2;
+  string release_manifest_id = 3;
+  string query_id = 4;
+  map<string, double> stage_metrics = 5;
+  string attribution_verdict = 6;
+  repeated string silent_gate_flags = 7;
+  map<string, string> feedback_timestamps = 8;
+  string created_at = 9;
+}
+
+message RolloutPlan {
+  int32 current_index_version = 1;
+  int32 target_index_version = 2;
+  repeated double rings = 3;
+  int32 rollback_seconds = 4;
+  string status = 5;
+}

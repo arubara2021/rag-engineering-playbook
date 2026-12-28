@@ -1,0 +1,80 @@
+{
+  "tenant_id": "t_demo",
+  "documents": [
+    "documents/acme_service_agreement.md"
+  ],
+  "queries": [
+    {
+      "query_id": "q_uptime",
+      "query": "What is the monthly uptime SLA?",
+      "expected_contains": ["99.95"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_enterprise_price",
+      "query": "What is the monthly price of the Enterprise plan?",
+      "expected_contains": ["1,999"],
+      "slice": "table_lookup"
+    },
+    {
+      "query_id": "q_sso_plan",
+      "query": "Which plan includes single sign-on?",
+      "expected_contains": ["Enterprise"],
+      "slice": "table_lookup"
+    },
+    {
+      "query_id": "q_termination_notice",
+      "query": "How much written notice is required to terminate for convenience?",
+      "expected_contains": ["thirty days"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_liability_cap",
+      "query": "What is the aggregate liability cap?",
+      "expected_contains": ["twelve months"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_encryption_at_rest",
+      "query": "What encryption is used for data at rest?",
+      "expected_contains": ["AES-256"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_p1_response",
+      "query": "What is the first response time for a Severity 1 incident?",
+      "expected_contains": ["15 minutes"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_annual_discount",
+      "query": "What is the discount for annual billing?",
+      "expected_contains": ["10%"],
+      "slice": "table_lookup"
+    },
+    {
+      "query_id": "q_certification",
+      "query": "What certification does Acme Cloud hold?",
+      "expected_contains": ["SOC 2"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_cure_period",
+      "query": "How long is the cure period after a material breach?",
+      "expected_contains": ["fifteen days"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_p3_response",
+      "query": "What is the first response time for a Severity 3 incident?",
+      "expected_contains": ["8 hours"],
+      "slice": "text_factoid"
+    },
+    {
+      "query_id": "q_data_residency",
+      "query": "What data residency regions are available?",
+      "expected_contains": ["European Union"],
+      "slice": "text_factoid"
+    }
+  ]
+}
